@@ -1,0 +1,17 @@
+{
+  "id": "neutron_blaster_cannon_ii",
+  "name": "Neutron Blaster Cannon II",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 20.8,
+  "cpu": 58.0,
+  "capacitorUse": 4.0,
+  "cycleTime": 7.9,
+  "attributes": {
+    "damageKinetic": 58.0,
+    "damageThermal": 29.0,
+    "optimalRange": 6000.0,
+    "falloffRange": 6500.0,
+    "trackingSpeed": 0.06
+  }
+}

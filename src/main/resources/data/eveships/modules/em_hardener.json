@@ -1,0 +1,13 @@
+{
+  "id": "em_hardener",
+  "name": "EM Hardener I",
+  "category": "LOW",
+  "group": "HARDENER",
+  "powergrid": 1.0,
+  "cpu": 18.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "resistEmBonus": 35.0
+  }
+}

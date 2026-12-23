@@ -1,0 +1,11 @@
+{
+  "id": "covert_cynosural_field_generator",
+  "name": "Covert Cynosural Field Generator I",
+  "category": "HIGH",
+  "group": "CYNO",
+  "powergrid": 10.0,
+  "cpu": 60.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "heavy_assault_missile_launcher_ii",
+  "name": "Heavy Assault Missile Launcher II",
+  "category": "HIGH",
+  "group": "MISSILE_LAUNCHER",
+  "powergrid": 13.2,
+  "cpu": 50.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 6.4,
+  "attributes": {
+    "damageKinetic": 126.0,
+    "flightTime": 4.0,
+    "missileVelocity": 3375.0
+  }
+}

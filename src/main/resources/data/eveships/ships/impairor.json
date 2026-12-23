@@ -1,0 +1,43 @@
+{
+  "id": "impairor",
+  "name": "Impairor-class Corvette",
+  "race": "Amarr",
+  "hullClass": "SHUTTLE",
+  "techLevel": 1,
+  "slots": {
+    "high": 2,
+    "mid": 2,
+    "low": 1,
+    "rig": 0
+  },
+  "powergrid": 15.0,
+  "cpu": 110.0,
+  "capacitor": 240.0,
+  "capacitorRechargeTime": 120.0,
+  "shieldHP": 200.0,
+  "armorHP": 220.0,
+  "hullHP": 150.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 315.0,
+  "signatureRadius": 25.0,
+  "mass": 1030000.0,
+  "agility": 4.0,
+  "cargoHold": 120.0,
+  "warpSpeed": 3.0,
+  "description": "Amarr Empire starter corvette with golden armor plating.",
+  "boxWidth": 5.11,
+  "boxHeight": 2.71,
+  "boxLength": 11.05
+}

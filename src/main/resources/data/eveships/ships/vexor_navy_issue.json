@@ -1,0 +1,43 @@
+{
+  "id": "vexor_navy_issue",
+  "name": "Vexor Navy Issue-class Cruiser",
+  "race": "Gallente",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 4,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 850.0,
+  "cpu": 350.0,
+  "capacitor": 1500.0,
+  "capacitorRechargeTime": 490.0,
+  "shieldHP": 1650.0,
+  "armorHP": 3000.0,
+  "hullHP": 3000.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 210.0,
+  "signatureRadius": 130.0,
+  "mass": 9700000.0,
+  "agility": 0.51,
+  "cargoHold": 460.0,
+  "warpSpeed": 4.0,
+  "description": "The Navy Issue edition of the Vexor cruiser has been recently retooled by Federation Navy engineers to increase its armor repair and hybrid weapon capabilities. The result is a monster of a combat cruiser that is capable of trading blows with any enemies of freedom across the New Eden cluster.",
+  "boxWidth": 8.5,
+  "boxHeight": 14.97,
+  "boxLength": 18.03
+}

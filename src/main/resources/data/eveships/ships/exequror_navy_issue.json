@@ -1,0 +1,43 @@
+{
+  "id": "exequror_navy_issue",
+  "name": "Exequror Navy Issue-class Cruiser",
+  "race": "Gallente",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 4,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 1030.0,
+  "cpu": 340.0,
+  "capacitor": 1500.0,
+  "capacitorRechargeTime": 490.0,
+  "shieldHP": 1800.0,
+  "armorHP": 1950.0,
+  "hullHP": 2550.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 270.0,
+  "signatureRadius": 120.0,
+  "mass": 11280000.0,
+  "agility": 0.44,
+  "cargoHold": 465.0,
+  "warpSpeed": 4.0,
+  "description": "The Exequror Navy Issue was commissioned by Federation Navy High Command in response to the proliferation of close-range blaster vessels on the modern stellar battlefield. While it doesn't boast the speed of some of its class counterparts, this up-close-and-personal gunboat nonetheless possesses some of the more advanced hybrid plasma-coil compression subsystems available, making it a lethal adver",
+  "boxWidth": 9.64,
+  "boxHeight": 8.85,
+  "boxLength": 22.0
+}

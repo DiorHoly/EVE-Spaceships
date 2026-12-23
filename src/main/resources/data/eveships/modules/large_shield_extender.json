@@ -1,0 +1,14 @@
+{
+  "id": "large_shield_extender",
+  "name": "Large Shield Extender I",
+  "category": "MID",
+  "group": "SHIELD_EXTENDER",
+  "powergrid": 17.0,
+  "cpu": 60.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "shieldHPBonus": 2600.0,
+    "massAddition": 2500000.0
+  }
+}

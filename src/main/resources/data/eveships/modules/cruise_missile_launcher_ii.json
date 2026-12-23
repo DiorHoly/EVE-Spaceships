@@ -1,0 +1,15 @@
+{
+  "id": "cruise_missile_launcher_ii",
+  "name": "Cruise Missile Launcher II",
+  "category": "HIGH",
+  "group": "MISSILE_LAUNCHER",
+  "powergrid": 1375.0,
+  "cpu": 66.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 16.6,
+  "attributes": {
+    "damageKinetic": 460.0,
+    "flightTime": 10.0,
+    "missileVelocity": 5200.0
+  }
+}

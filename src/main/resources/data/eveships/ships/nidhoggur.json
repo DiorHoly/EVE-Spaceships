@@ -1,0 +1,43 @@
+{
+  "id": "nidhoggur",
+  "name": "Nidhoggur-class Carrier",
+  "race": "Minmatar",
+  "hullClass": "CARRIER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 6,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 500000.0,
+  "cpu": 775.0,
+  "capacitor": 48000.0,
+  "capacitorRechargeTime": 3690.0,
+  "shieldHP": 67000.0,
+  "armorHP": 66000.0,
+  "hullHP": 62500.0,
+  "shieldRechargeTime": 15000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 85.0,
+  "signatureRadius": 9865.0,
+  "mass": 1230000000.0,
+  "agility": 0.039,
+  "cargoHold": 3000.0,
+  "warpSpeed": 1.5,
+  "description": "Essentially a pared-down version of its big brother the Hel, the Nidhoggur nonetheless displays the same austerity of vision evident in its sibling. Quite purposefully created for nothing less than all-out warfare, and quite comfortable with that fact, the Nidhoggur will no doubt find itself a mainstay on many a battlefield.\n\nThe Nidhoggur is capable of generating a <a href=showinfo:83094>Jump Con",
+  "boxWidth": 10.1,
+  "boxHeight": 4.09,
+  "boxLength": 33.45
+}

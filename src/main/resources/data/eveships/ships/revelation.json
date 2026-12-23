@@ -1,0 +1,43 @@
+{
+  "id": "revelation",
+  "name": "Revelation-class Dreadnought",
+  "race": "Amarr",
+  "hullClass": "DREADNOUGHT",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 4,
+    "low": 8,
+    "rig": 3
+  },
+  "powergrid": 700000.0,
+  "cpu": 650.0,
+  "capacitor": 60000.0,
+  "capacitorRechargeTime": 4400.0,
+  "shieldHP": 78100.0,
+  "armorHP": 113000.0,
+  "hullHP": 113000.0,
+  "shieldRechargeTime": 15000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 75.0,
+  "signatureRadius": 11100.0,
+  "mass": 1290000000.0,
+  "agility": 0.044,
+  "cargoHold": 2175.0,
+  "warpSpeed": 1.5,
+  "description": "The Revelation represents the pinnacle of Amarrian military technology. Maintaining their proud tradition of producing the strongest armor plating to be found anywhere, the Empire's engineers outdid themselves in creating what is arguably the most resilient dreadnought in existence.\n\nAdded to that, the Revelation's ability to fire capital beams makes its position on the battlefield a unique one. W",
+  "boxWidth": 6.73,
+  "boxHeight": 14.98,
+  "boxLength": 38.81
+}

@@ -1,0 +1,43 @@
+{
+  "id": "leviathan",
+  "name": "Leviathan-class Titan",
+  "race": "Caldari",
+  "hullClass": "TITAN",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 8,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 755000.0,
+  "cpu": 1250.0,
+  "capacitor": 128000.0,
+  "capacitorRechargeTime": 7110.0,
+  "shieldHP": 650000.0,
+  "armorHP": 300000.0,
+  "hullHP": 350000.0,
+  "shieldRechargeTime": 20000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 60.0,
+  "signatureRadius": 23590.0,
+  "mass": 2300000000.0,
+  "agility": 0.035,
+  "cargoHold": 13750.0,
+  "warpSpeed": 1.5,
+  "description": "Citizens of the State, rejoice!<br>\nToday, a great milestone has been achieved by our glorious leaders. A stepping stone in the grand story of our empire has been traversed. Our individual fears may be quietened; the safety of our great nation has been secured.<br>\nToday, unyielding, we have walked the way of the warrior. In our hands have our fates been molded. On the Leviathan's back will our ci",
+  "boxWidth": 8.32,
+  "boxHeight": 10.85,
+  "boxLength": 55.25
+}

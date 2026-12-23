@@ -1,0 +1,43 @@
+{
+  "id": "brutix",
+  "name": "Brutix-class Battlecruiser",
+  "race": "Gallente",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 4,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 1125.0,
+  "cpu": 435.0,
+  "capacitor": 3100.0,
+  "capacitorRechargeTime": 775.0,
+  "shieldHP": 3500.0,
+  "armorHP": 4500.0,
+  "hullHP": 5000.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 160.0,
+  "signatureRadius": 305.0,
+  "mass": 11800000.0,
+  "agility": 0.68,
+  "cargoHold": 475.0,
+  "warpSpeed": 3.5,
+  "description": "One of the most ferocious war vessels to ever spring from Gallente starship design, the Brutix is a behemoth in every sense of the word. When this hard-hitting monster appears, the battlefield takes notice.",
+  "boxWidth": 16.31,
+  "boxHeight": 11.33,
+  "boxLength": 21.2
+}

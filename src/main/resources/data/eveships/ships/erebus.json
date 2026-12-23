@@ -1,0 +1,43 @@
+{
+  "id": "erebus",
+  "name": "Erebus-class Titan",
+  "race": "Gallente",
+  "hullClass": "TITAN",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 6,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 1050000.0,
+  "cpu": 950.0,
+  "capacitor": 130000.0,
+  "capacitorRechargeTime": 7220.0,
+  "shieldHP": 270000.0,
+  "armorHP": 600000.0,
+  "hullHP": 410000.0,
+  "shieldRechargeTime": 20000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 70.0,
+  "signatureRadius": 23205.0,
+  "mass": 2100000000.0,
+  "agility": 0.037,
+  "cargoHold": 16250.0,
+  "warpSpeed": 1.5,
+  "description": "From the formless void's gaping maw, there springs an entity. Not an entity such as any you can conceive of, nor I; an entity more primordial than the elements themselves, yet constantly coming into existence even as it is destroyed. It is the Child of Chaos, the Pathway to the Next.\n\nThe darkness shall swallow the land, and in its wake there will follow a storm, as the appetite of nothing expands",
+  "boxWidth": 11.98,
+  "boxHeight": 17.9,
+  "boxLength": 55.25
+}

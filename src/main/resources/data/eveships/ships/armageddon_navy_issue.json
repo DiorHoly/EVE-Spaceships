@@ -1,0 +1,43 @@
+{
+  "id": "armageddon_navy_issue",
+  "name": "Armageddon Navy Issue-class Battleship",
+  "race": "Amarr",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 5,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 16000.0,
+  "cpu": 560.0,
+  "capacitor": 6000.0,
+  "capacitorRechargeTime": 1100.0,
+  "shieldHP": 9350.0,
+  "armorHP": 12650.0,
+  "hullHP": 11000.0,
+  "shieldRechargeTime": 3390.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 105.0,
+  "signatureRadius": 400.0,
+  "mass": 105200000.0,
+  "agility": 0.13,
+  "cargoHold": 875.0,
+  "warpSpeed": 3.0,
+  "description": "An improved version of the feared Armageddon-class battleship, this vessel is probably one of the deadliest war machines ever built by the hand of man. Commanding one is among the greatest honors one can attain in the Amarr Empire, and suffering the fury of its turret batteries is surely the fastest way to reunite with the void.",
+  "boxWidth": 4.49,
+  "boxHeight": 6.11,
+  "boxLength": 22.69
+}

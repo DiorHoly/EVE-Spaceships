@@ -1,0 +1,43 @@
+{
+  "id": "incursus",
+  "name": "Incursus-class Frigate",
+  "race": "Gallente",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 3,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 40.0,
+  "cpu": 135.0,
+  "capacitor": 300.0,
+  "capacitorRechargeTime": 250.0,
+  "shieldHP": 250.0,
+  "armorHP": 500.0,
+  "hullHP": 450.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 340.0,
+  "signatureRadius": 40.0,
+  "mass": 1120000.0,
+  "agility": 4.2,
+  "cargoHold": 135.0,
+  "warpSpeed": 5.0,
+  "description": "Gallente blaster frigate with an active armor tank and aggressive hull bonuses.",
+  "boxWidth": 4.47,
+  "boxHeight": 5.18,
+  "boxLength": 13.68
+}

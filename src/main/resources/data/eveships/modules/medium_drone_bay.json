@@ -1,0 +1,18 @@
+{
+  "id": "medium_drone_bay",
+  "name": "Medium Drone Bay I",
+  "category": "HIGH",
+  "group": "DRONE",
+  "powergrid": 28.0,
+  "cpu": 30.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 1.0,
+  "attributes": {
+    "droneCount": 2.0,
+    "droneDamageEm": 7.0,
+    "droneDamageThermal": 5.0,
+    "droneCycleTime": 2.5,
+    "droneRange": 42.0,
+    "droneSpeed": 0.5
+  }
+}

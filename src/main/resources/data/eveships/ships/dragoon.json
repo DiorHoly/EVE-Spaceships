@@ -1,0 +1,43 @@
+{
+  "id": "dragoon",
+  "name": "Dragoon-class Destroyer",
+  "race": "Amarr",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 3,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 58.0,
+  "cpu": 155.0,
+  "capacitor": 600.0,
+  "capacitorRechargeTime": 275.0,
+  "shieldHP": 750.0,
+  "armorHP": 950.0,
+  "hullHP": 850.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 240.0,
+  "signatureRadius": 66.0,
+  "mass": 1700000.0,
+  "agility": 2.87,
+  "cargoHold": 300.0,
+  "warpSpeed": 4.5,
+  "description": "The Dragoon follows old religious tenets - ones thought rather dark by the majority of the cluster, but found perfectly normal by Amarr minds - that to exist as God's chosen people means fulfilling a very definite and often forceful role. This includes not only imposing the will of God, often through the time-honored methods of mindless proxies, but also profiting, even being nourished, off the en",
+  "boxWidth": 7.46,
+  "boxHeight": 3.4,
+  "boxLength": 19.67
+}

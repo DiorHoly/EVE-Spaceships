@@ -1,0 +1,14 @@
+{
+  "id": "ballistic_control_system_ii",
+  "name": "Ballistic Control System II",
+  "category": "LOW",
+  "group": "DAMAGE_MOD",
+  "powergrid": 1.0,
+  "cpu": 40.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "damageBonusPct": 10.0,
+    "rofBonusPct": 10.5
+  }
+}

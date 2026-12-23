@@ -1,0 +1,43 @@
+{
+  "id": "caracal",
+  "name": "Caracal-class Cruiser",
+  "race": "Caldari",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 4,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 620.0,
+  "cpu": 350.0,
+  "capacitor": 1300.0,
+  "capacitorRechargeTime": 460.0,
+  "shieldHP": 1500.0,
+  "armorHP": 1200.0,
+  "hullHP": 1400.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 235.0,
+  "signatureRadius": 105.0,
+  "mass": 11980000.0,
+  "agility": 0.42,
+  "cargoHold": 450.0,
+  "warpSpeed": 3.0,
+  "description": "Caldari cruiser famous for its long-range missile volleys.",
+  "boxWidth": 9.81,
+  "boxHeight": 6.91,
+  "boxLength": 21.38
+}

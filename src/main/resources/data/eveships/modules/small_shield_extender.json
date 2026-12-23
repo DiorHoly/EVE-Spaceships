@@ -1,0 +1,14 @@
+{
+  "id": "small_shield_extender",
+  "name": "Small Shield Extender I",
+  "category": "MID",
+  "group": "SHIELD_EXTENDER",
+  "powergrid": 1.0,
+  "cpu": 18.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "shieldHPBonus": 400.0,
+    "massAddition": 500000.0
+  }
+}

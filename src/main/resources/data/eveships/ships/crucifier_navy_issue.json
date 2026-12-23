@@ -1,0 +1,43 @@
+{
+  "id": "crucifier_navy_issue",
+  "name": "Crucifier Navy Issue-class Frigate",
+  "race": "Amarr",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 4,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 42.0,
+  "cpu": 160.0,
+  "capacitor": 500.0,
+  "capacitorRechargeTime": 250.0,
+  "shieldHP": 375.0,
+  "armorHP": 700.0,
+  "hullHP": 525.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 340.0,
+  "signatureRadius": 38.0,
+  "mass": 1064000.0,
+  "agility": 3.35,
+  "cargoHold": 165.0,
+  "warpSpeed": 5.0,
+  "description": "As YC117 came to a close, the Imperial Navy found itself facing the most significant series of crises in over seven years. The loss of Empress Jamyl Sarum to the hostile and enigmatic Drifter fleet followed by further Drifter incursions into the Empire left the Navy stretched thin and barely able to keep up with the demands of defending the throne worlds. In response to these challenges, the Empir",
+  "boxWidth": 6.56,
+  "boxHeight": 5.57,
+  "boxLength": 13.49
+}

@@ -1,0 +1,13 @@
+{
+  "id": "damage_control_ii",
+  "name": "Damage Control II",
+  "category": "LOW",
+  "group": "DAMAGE_CONTROL",
+  "powergrid": 1.0,
+  "cpu": 30.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "resistAllBonus": 17.5
+  }
+}

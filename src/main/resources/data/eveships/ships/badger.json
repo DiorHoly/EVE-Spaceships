@@ -1,0 +1,43 @@
+{
+  "id": "badger",
+  "name": "Badger-class Industrial",
+  "race": "Caldari",
+  "hullClass": "INDUSTRIAL",
+  "techLevel": 1,
+  "slots": {
+    "high": 2,
+    "mid": 6,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 185.0,
+  "cpu": 380.0,
+  "capacitor": 440.0,
+  "capacitorRechargeTime": 242.5,
+  "shieldHP": 1440.0,
+  "armorHP": 750.0,
+  "hullHP": 2060.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 127.0,
+  "signatureRadius": 190.0,
+  "mass": 10650000.0,
+  "agility": 0.94,
+  "cargoHold": 3900.0,
+  "warpSpeed": 3.5,
+  "description": "The Badger-class hauler is the main light cargo-carrier for the Caldari State, particularly for long, arduous trade runs. Its large size and flexible defenses make it perfectly equipped for those tasks, although the Caldari seldom let it roam alone.",
+  "boxWidth": 4.92,
+  "boxHeight": 4.82,
+  "boxLength": 21.2
+}

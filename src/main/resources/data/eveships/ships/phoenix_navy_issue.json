@@ -1,0 +1,43 @@
+{
+  "id": "phoenix_navy_issue",
+  "name": "Phoenix Navy Issue-class Dreadnought",
+  "race": "Caldari",
+  "hullClass": "DREADNOUGHT",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 8,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 575000.0,
+  "cpu": 1010.0,
+  "capacitor": 52500.0,
+  "capacitorRechargeTime": 3850.0,
+  "shieldHP": 156300.0,
+  "armorHP": 130200.0,
+  "hullHP": 156300.0,
+  "shieldRechargeTime": 15000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 70.0,
+  "signatureRadius": 11200.0,
+  "mass": 1270000000.0,
+  "agility": 0.045,
+  "cargoHold": 2750.0,
+  "warpSpeed": 1.5,
+  "description": "Caldari doctrine focuses on distributed fleets with well-equipped and independently operating squadrons of agile strikeforces, nevertheless the State has always maintained a powerful capital fleet capability. Military reforms in the wake of losses suffered by the State during the Triglavian Invasions included significant programs aimed at improving the core dreadnought fleets of the Caldari Navy. ",
+  "boxWidth": 11.58,
+  "boxHeight": 8.33,
+  "boxLength": 38.81
+}

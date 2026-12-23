@@ -1,0 +1,43 @@
+{
+  "id": "algos_navy_issue",
+  "name": "Algos Navy Issue-class Destroyer",
+  "race": "Gallente",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 3,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 58.0,
+  "cpu": 175.0,
+  "capacitor": 550.0,
+  "capacitorRechargeTime": 350.0,
+  "shieldHP": 1200.0,
+  "armorHP": 1275.0,
+  "hullHP": 1425.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 260.0,
+  "signatureRadius": 72.0,
+  "mass": 1600000.0,
+  "agility": 2.71,
+  "cargoHold": 350.0,
+  "warpSpeed": 4.5,
+  "description": "The election of Alix Moreau in YC128 brought a new focus on research and development to the Gallente Federation. In their role as a science advisor prior to winning the election, Moreau had tagged a number of innovative new patents submitted by CreoDron for further development. As President, they were able to ensure they entered production. \n\nThe Algos was identified as an ideal design to iterate ",
+  "boxWidth": 8.8,
+  "boxHeight": 4.08,
+  "boxLength": 19.67
+}

@@ -1,0 +1,43 @@
+{
+  "id": "hel",
+  "name": "Hel-class Supercarrier",
+  "race": "Minmatar",
+  "hullClass": "SUPERCARRIER",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 7,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 650000.0,
+  "cpu": 950.0,
+  "capacitor": 78000.0,
+  "capacitorRechargeTime": 4880.0,
+  "shieldHP": 490000.0,
+  "armorHP": 300000.0,
+  "hullHP": 220000.0,
+  "shieldRechargeTime": 20000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 85.0,
+  "signatureRadius": 18640.0,
+  "mass": 1650000000.0,
+  "agility": 0.035,
+  "cargoHold": 1720.0,
+  "warpSpeed": 1.5,
+  "description": "Inspired by a vicious scissor-toothed shark indigenous to old-world Matar, the Hel is widely viewed as a sign of a Republic out for blood. Since the beginning of its development it has remained a project cloaked in secrecy, with precious few people aware of its progress and its capabilities, and its formal unveiling has come as a defiant slap in the face to many who formerly believed the Matari in",
+  "boxWidth": 12.6,
+  "boxHeight": 8.42,
+  "boxLength": 50.65
+}

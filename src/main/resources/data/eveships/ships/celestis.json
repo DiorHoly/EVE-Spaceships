@@ -1,0 +1,43 @@
+{
+  "id": "celestis",
+  "name": "Celestis-class Cruiser",
+  "race": "Gallente",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 5,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 575.0,
+  "cpu": 375.0,
+  "capacitor": 1300.0,
+  "capacitorRechargeTime": 463.0,
+  "shieldHP": 1200.0,
+  "armorHP": 1300.0,
+  "hullHP": 1700.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 210.0,
+  "signatureRadius": 135.0,
+  "mass": 12070000.0,
+  "agility": 0.505,
+  "cargoHold": 320.0,
+  "warpSpeed": 4.0,
+  "description": "The Celestis cruiser is a versatile ship which can be employed in a myriad of roles, making it handy for small corporations with a limited number of ships. True to Gallente style the Celestis is especially deadly in close quarters combat due to its advanced targeting systems.",
+  "boxWidth": 10.84,
+  "boxHeight": 16.44,
+  "boxLength": 13.26
+}

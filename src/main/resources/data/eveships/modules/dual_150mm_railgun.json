@@ -1,0 +1,17 @@
+{
+  "id": "dual_150mm_railgun",
+  "name": "Dual 150mm Railgun I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 2.0,
+  "cpu": 11.0,
+  "capacitorUse": 1.5,
+  "cycleTime": 5.0,
+  "attributes": {
+    "damageKinetic": 9.0,
+    "damageThermal": 6.0,
+    "optimalRange": 12000.0,
+    "falloffRange": 4000.0,
+    "trackingSpeed": 0.04
+  }
+}

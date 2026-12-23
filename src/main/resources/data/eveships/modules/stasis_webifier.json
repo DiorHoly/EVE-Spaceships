@@ -1,0 +1,14 @@
+{
+  "id": "stasis_webifier",
+  "name": "Stasis Webifier I",
+  "category": "MID",
+  "group": "ELECTRONIC_WARFARE",
+  "powergrid": 1.0,
+  "cpu": 30.0,
+  "capacitorUse": 2.5,
+  "cycleTime": 5.0,
+  "attributes": {
+    "webRange": 10000.0,
+    "webSpeedFactor": -55.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "800mm_plate",
+  "name": "800mm Rolled Tungsten Plate I",
+  "category": "LOW",
+  "group": "ARMOR_PLATE",
+  "powergrid": 17.0,
+  "cpu": 18.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "armorHPBonus": 2100.0,
+    "massAddition": 1500000.0
+  }
+}

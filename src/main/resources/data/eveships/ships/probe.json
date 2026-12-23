@@ -1,0 +1,43 @@
+{
+  "id": "probe",
+  "name": "Probe-class Frigate",
+  "race": "Minmatar",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 4,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 25.0,
+  "cpu": 240.0,
+  "capacitor": 235.0,
+  "capacitorRechargeTime": 130.0,
+  "shieldHP": 300.0,
+  "armorHP": 300.0,
+  "hullHP": 225.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 360.0,
+  "signatureRadius": 38.0,
+  "mass": 1123000.0,
+  "agility": 3.58,
+  "cargoHold": 400.0,
+  "warpSpeed": 5.0,
+  "description": "The Probe is large compared to most Minmatar frigates and is considered a good scout and cargo-runner. Uncharacteristically for a Minmatar ship, its hard outer coating makes it difficult to destroy, while the limited weapon hardpoints force it to rely on drone assistance if engaged in combat.",
+  "boxWidth": 9.37,
+  "boxHeight": 7.12,
+  "boxLength": 11.18
+}

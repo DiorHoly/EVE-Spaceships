@@ -1,0 +1,43 @@
+{
+  "id": "blackbird",
+  "name": "Blackbird-class Cruiser",
+  "race": "Caldari",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 6,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 525.0,
+  "cpu": 425.0,
+  "capacitor": 1250.0,
+  "capacitorRechargeTime": 445.0,
+  "shieldHP": 1400.0,
+  "armorHP": 1200.0,
+  "hullHP": 1400.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 190.0,
+  "signatureRadius": 135.0,
+  "mass": 13190000.0,
+  "agility": 0.48,
+  "cargoHold": 305.0,
+  "warpSpeed": 4.0,
+  "description": "The Blackbird is a small high-tech cruiser newly employed by the Caldari Navy. Commonly seen in fleet battles or acting as wingman, it is not intended for head-on slugfests, but rather delicate tactical situations.",
+  "boxWidth": 19.25,
+  "boxHeight": 8.2,
+  "boxLength": 17.58
+}

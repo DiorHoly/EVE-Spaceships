@@ -1,0 +1,43 @@
+{
+  "id": "harbinger",
+  "name": "Harbinger-class Battlecruiser",
+  "race": "Amarr",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 4,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 1550.0,
+  "cpu": 375.0,
+  "capacitor": 3500.0,
+  "capacitorRechargeTime": 875.0,
+  "shieldHP": 3000.0,
+  "armorHP": 5250.0,
+  "hullHP": 4500.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 175.0,
+  "signatureRadius": 270.0,
+  "mass": 15500000.0,
+  "agility": 0.57,
+  "cargoHold": 375.0,
+  "warpSpeed": 3.5,
+  "description": "Right from its very appearance on a battlefield, the Harbinger proclaims its status as a massive weapon, a laser burning through the heart of the ungodly. Everything about it exhibits this focused intent, from the lights on its nose and wings that root out the infidels, to the large number of turreted high slots that serve to destroy them. Should any heathens be left alive after the Harbinger's in",
+  "boxWidth": 11.64,
+  "boxHeight": 4.27,
+  "boxLength": 21.29
+}

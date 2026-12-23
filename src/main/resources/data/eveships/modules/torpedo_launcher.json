@@ -1,0 +1,15 @@
+{
+  "id": "torpedo_launcher",
+  "name": "Torpedo Launcher I",
+  "category": "HIGH",
+  "group": "MISSILE_LAUNCHER",
+  "powergrid": 60.0,
+  "cpu": 45.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 18.0,
+  "attributes": {
+    "damageKinetic": 320.0,
+    "flightTime": 6.0,
+    "missileVelocity": 1500.0
+  }
+}

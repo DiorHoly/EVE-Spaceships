@@ -1,0 +1,15 @@
+{
+  "id": "rapid_heavy_missile_launcher",
+  "name": "Rapid Heavy Missile Launcher I",
+  "category": "HIGH",
+  "group": "MISSILE_LAUNCHER",
+  "powergrid": 40.0,
+  "cpu": 45.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 12.0,
+  "attributes": {
+    "damageKinetic": 180.0,
+    "flightTime": 5.0,
+    "missileVelocity": 4000.0
+  }
+}

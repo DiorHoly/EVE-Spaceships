@@ -1,0 +1,43 @@
+{
+  "id": "apocalypse_navy_issue",
+  "name": "Apocalypse Navy Issue-class Battleship",
+  "race": "Amarr",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 4,
+    "low": 8,
+    "rig": 3
+  },
+  "powergrid": 22000.0,
+  "cpu": 580.0,
+  "capacitor": 7000.0,
+  "capacitorRechargeTime": 1000.0,
+  "shieldHP": 8800.0,
+  "armorHP": 11550.0,
+  "hullHP": 11000.0,
+  "shieldRechargeTime": 3390.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 120.0,
+  "signatureRadius": 370.0,
+  "mass": 97100000.0,
+  "agility": 0.115,
+  "cargoHold": 790.0,
+  "warpSpeed": 3.0,
+  "description": "The Empire's inner circle of armaments manufacturers has long been proud of the expert methods utilized to harden the Navy Issue Apocalypse's armor plating and structural framework to such an amazing degree. Its shield systems are also state-of-the-art, rivalling even Caldari Prime's best. Fearsome by reputation, this is the flagship vessel of the Imperial Navy's elite wing. Not many are unfortuna",
+  "boxWidth": 2.68,
+  "boxHeight": 6.86,
+  "boxLength": 25.88
+}

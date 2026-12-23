@@ -1,0 +1,43 @@
+{
+  "id": "vigil",
+  "name": "Vigil-class Frigate",
+  "race": "Minmatar",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 2,
+    "mid": 5,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 26.0,
+  "cpu": 225.0,
+  "capacitor": 235.0,
+  "capacitorRechargeTime": 130.0,
+  "shieldHP": 350.0,
+  "armorHP": 300.0,
+  "hullHP": 300.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 410.0,
+  "signatureRadius": 34.0,
+  "mass": 1080000.0,
+  "agility": 3.22,
+  "cargoHold": 250.0,
+  "warpSpeed": 5.0,
+  "description": "The Vigil is an unusual Minmatar ship, serving both as a long range scout as well as an electronic warfare platform. It is fast and agile, allowing it to keep the distance needed to avoid enemy fire while making use of jammers or other electronic gadgets.",
+  "boxWidth": 4.8,
+  "boxHeight": 12.41,
+  "boxLength": 5.39
+}

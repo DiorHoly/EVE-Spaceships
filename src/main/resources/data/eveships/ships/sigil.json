@@ -1,0 +1,43 @@
+{
+  "id": "sigil",
+  "name": "Sigil-class Industrial",
+  "race": "Amarr",
+  "hullClass": "INDUSTRIAL",
+  "techLevel": 1,
+  "slots": {
+    "high": 2,
+    "mid": 4,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 250.0,
+  "cpu": 300.0,
+  "capacitor": 680.0,
+  "capacitorRechargeTime": 381.2,
+  "shieldHP": 780.0,
+  "armorHP": 1900.0,
+  "hullHP": 2400.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 125.0,
+  "signatureRadius": 175.0,
+  "mass": 11000000.0,
+  "agility": 0.86,
+  "cargoHold": 2100.0,
+  "warpSpeed": 3.5,
+  "description": "The Sigil is a recent ship from Viziam based on an old slave transport design.",
+  "boxWidth": 7.14,
+  "boxHeight": 7.57,
+  "boxLength": 21.89
+}

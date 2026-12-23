@@ -1,0 +1,43 @@
+{
+  "id": "republic_fleet_firetail",
+  "name": "Republic Fleet Firetail-class Frigate",
+  "race": "Minmatar",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 4,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 40.0,
+  "cpu": 150.0,
+  "capacitor": 280.0,
+  "capacitorRechargeTime": 140.0,
+  "shieldHP": 675.0,
+  "armorHP": 675.0,
+  "hullHP": 525.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 410.0,
+  "signatureRadius": 35.0,
+  "mass": 1098000.0,
+  "agility": 3.2,
+  "cargoHold": 135.0,
+  "warpSpeed": 5.0,
+  "description": "The Firetail is modeled off a fighter frigate known as the Shamrock, a design used by a small, now-extinct pirate faction known as Lazari Dromitus. The blueprint found its way into the hands of Matari military forces after a raid on Lazari Dromitus's headquarters succeeded in killing its leader, thus beheading the organization and scattering its remnants to the four winds. It has since been improv",
+  "boxWidth": 12.87,
+  "boxHeight": 5.84,
+  "boxLength": 12.31
+}

@@ -1,0 +1,43 @@
+{
+  "id": "osprey_navy_issue",
+  "name": "Osprey Navy Issue-class Cruiser",
+  "race": "Caldari",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 6,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 730.0,
+  "cpu": 450.0,
+  "capacitor": 1450.0,
+  "capacitorRechargeTime": 482.5,
+  "shieldHP": 2550.0,
+  "armorHP": 1800.0,
+  "hullHP": 2100.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 260.0,
+  "signatureRadius": 115.0,
+  "mass": 11780000.0,
+  "agility": 0.385,
+  "cargoHold": 460.0,
+  "warpSpeed": 4.0,
+  "description": "Caldari ships have never been renowned for their speed. With this in mind, Caldari Navy engineers set about designing the Osprey Navy Issue. The fastest Caldari cruiser in existence and a formidable missile boat, this vessel gives Navy personnel and State loyalists alike greater opportunities to conduct true skirmish warfare than ever before.",
+  "boxWidth": 16.08,
+  "boxHeight": 8.7,
+  "boxLength": 20.5
+}

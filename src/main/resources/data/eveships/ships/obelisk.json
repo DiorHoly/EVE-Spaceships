@@ -1,0 +1,43 @@
+{
+  "id": "obelisk",
+  "name": "Obelisk-class Freighter",
+  "race": "Gallente",
+  "hullClass": "FREIGHTER",
+  "techLevel": 1,
+  "slots": {
+    "high": 0,
+    "mid": 0,
+    "low": 3,
+    "rig": 0
+  },
+  "powergrid": 3.0,
+  "cpu": 1.0,
+  "capacitor": 3500.0,
+  "capacitorRechargeTime": 215.6,
+  "shieldHP": 16800.0,
+  "armorHP": 48000.0,
+  "hullHP": 132000.0,
+  "shieldRechargeTime": 6000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 65.0,
+  "signatureRadius": 10605.0,
+  "mass": 940000000.0,
+  "agility": 0.062,
+  "cargoHold": 440000.0,
+  "warpSpeed": 1.5,
+  "description": "The Obelisk was designed by the Federation in response to the Caldari State's Charon freighter. Possessing similar characteristics but placing a greater emphasis on resilience, this massive juggernaut represents the latest, and arguably finest, step in Gallente transport technology.",
+  "boxWidth": 20.75,
+  "boxHeight": 27.3,
+  "boxLength": 28.74
+}

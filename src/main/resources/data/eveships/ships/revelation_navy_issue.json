@@ -1,0 +1,43 @@
+{
+  "id": "revelation_navy_issue",
+  "name": "Revelation Navy Issue-class Dreadnought",
+  "race": "Amarr",
+  "hullClass": "DREADNOUGHT",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 4,
+    "low": 8,
+    "rig": 3
+  },
+  "powergrid": 825000.0,
+  "cpu": 770.0,
+  "capacitor": 60000.0,
+  "capacitorRechargeTime": 4400.0,
+  "shieldHP": 117150.0,
+  "armorHP": 169500.0,
+  "hullHP": 169500.0,
+  "shieldRechargeTime": 15000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 75.0,
+  "signatureRadius": 11100.0,
+  "mass": 1290000000.0,
+  "agility": 0.044,
+  "cargoHold": 2175.0,
+  "warpSpeed": 1.5,
+  "description": "Imperial Navy planners regard the Revelation-class dreadnoughts as a mainstay of Amarr military capability, with numerous variants having been developed from the basic class, including several marks of planetary assault dreadnoughts. For fleet actions and sieges of space installations, the Ministry of War required that an upgraded Revelation Navy Issue be equipped with even heavier armor, the most",
+  "boxWidth": 6.73,
+  "boxHeight": 14.98,
+  "boxLength": 38.81
+}

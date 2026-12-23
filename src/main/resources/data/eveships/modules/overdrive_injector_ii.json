@@ -1,0 +1,13 @@
+{
+  "id": "overdrive_injector_ii",
+  "name": "Overdrive Injector System II",
+  "category": "LOW",
+  "group": "ENGINEERING",
+  "powergrid": 1.0,
+  "cpu": 14.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "velocityBonus": 16.0
+  }
+}

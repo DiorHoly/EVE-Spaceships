@@ -1,0 +1,43 @@
+{
+  "id": "charon",
+  "name": "Charon-class Freighter",
+  "race": "Caldari",
+  "hullClass": "FREIGHTER",
+  "techLevel": 1,
+  "slots": {
+    "high": 0,
+    "mid": 0,
+    "low": 3,
+    "rig": 0
+  },
+  "powergrid": 3.0,
+  "cpu": 1.0,
+  "capacitor": 3500.0,
+  "capacitorRechargeTime": 215.6,
+  "shieldHP": 60000.0,
+  "armorHP": 18000.0,
+  "hullHP": 93000.0,
+  "shieldRechargeTime": 6000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 60.0,
+  "signatureRadius": 10660.0,
+  "mass": 960000000.0,
+  "agility": 0.062,
+  "cargoHold": 465000.0,
+  "warpSpeed": 1.5,
+  "description": "As the makers of the Charon, the Caldari State are generally credited with pioneering the freighter class. Recognizing the need for a massive transport vehicle as deep space installations constantly increase in number, they set about making the ultimate in efficient mass transport - and were soon followed by the other empires.\n\nRegardless, the Charon still stands out as the benchmark by which the ",
+  "boxWidth": 12.38,
+  "boxHeight": 5.61,
+  "boxLength": 31.43
+}

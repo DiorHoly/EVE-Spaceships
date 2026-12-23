@@ -1,0 +1,13 @@
+{
+  "id": "small_shield_booster",
+  "name": "Small Shield Booster I",
+  "category": "MID",
+  "group": "SHIELD_BOOSTER",
+  "powergrid": 2.0,
+  "cpu": 20.0,
+  "capacitorUse": 3.0,
+  "cycleTime": 2.0,
+  "attributes": {
+    "shieldBoostPerCycle": 30.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "warp_scrambler",
+  "name": "Warp Scrambler I",
+  "category": "MID",
+  "group": "ELECTRONIC_WARFARE",
+  "powergrid": 1.0,
+  "cpu": 40.0,
+  "capacitorUse": 4.0,
+  "cycleTime": 5.0,
+  "attributes": {
+    "scramRange": 7500.0,
+    "scramStrength": 1.0
+  }
+}

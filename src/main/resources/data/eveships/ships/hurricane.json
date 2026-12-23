@@ -1,0 +1,43 @@
+{
+  "id": "hurricane",
+  "name": "Hurricane-class Battlecruiser",
+  "race": "Minmatar",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 4,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 1300.0,
+  "cpu": 330.0,
+  "capacitor": 2100.0,
+  "capacitorRechargeTime": 580.0,
+  "shieldHP": 2200.0,
+  "armorHP": 3000.0,
+  "hullHP": 2600.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 165.0,
+  "signatureRadius": 265.0,
+  "mass": 12810000.0,
+  "agility": 0.55,
+  "cargoHold": 475.0,
+  "warpSpeed": 2.5,
+  "description": "Minmatar battlecruiser, a versatile and heavy-hitting front-line ship.",
+  "boxWidth": 9.73,
+  "boxHeight": 3.23,
+  "boxLength": 22.59
+}

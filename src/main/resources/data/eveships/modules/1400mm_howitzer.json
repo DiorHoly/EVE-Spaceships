@@ -1,0 +1,17 @@
+{
+  "id": "1400mm_howitzer",
+  "name": "1400mm Howitzer Artillery I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 26.0,
+  "cpu": 38.0,
+  "capacitorUse": 3.0,
+  "cycleTime": 11.0,
+  "attributes": {
+    "damageKinetic": 40.0,
+    "damageExplosive": 24.0,
+    "optimalRange": 42000.0,
+    "falloffRange": 12000.0,
+    "trackingSpeed": 0.006
+  }
+}

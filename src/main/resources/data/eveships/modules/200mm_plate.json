@@ -1,0 +1,14 @@
+{
+  "id": "200mm_plate",
+  "name": "200mm Rolled Tungsten Plate I",
+  "category": "LOW",
+  "group": "ARMOR_PLATE",
+  "powergrid": 3.0,
+  "cpu": 5.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "armorHPBonus": 400.0,
+    "massAddition": 250000.0
+  }
+}

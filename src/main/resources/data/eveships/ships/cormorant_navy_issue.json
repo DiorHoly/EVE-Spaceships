@@ -1,0 +1,43 @@
+{
+  "id": "cormorant_navy_issue",
+  "name": "Cormorant Navy Issue-class Destroyer",
+  "race": "Caldari",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 4,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 71.0,
+  "cpu": 215.0,
+  "capacitor": 600.0,
+  "capacitorRechargeTime": 320.0,
+  "shieldHP": 1350.0,
+  "armorHP": 1050.0,
+  "hullHP": 1050.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 255.0,
+  "signatureRadius": 65.0,
+  "mass": 1700000.0,
+  "agility": 2.78,
+  "cargoHold": 425.0,
+  "warpSpeed": 4.5,
+  "description": "With the Cormorant well-established as a long-range anti-frigate platform, the Caldari Navy issued upgrade requirements that specified further enhancements to its ability to hit at range together with considerable improvements to defensive shield systems. Overhauling and expanding the energy systems and core processing systems to support these changes called for many changes to the base Cormorant'",
+  "boxWidth": 10.77,
+  "boxHeight": 3.85,
+  "boxLength": 18.12
+}

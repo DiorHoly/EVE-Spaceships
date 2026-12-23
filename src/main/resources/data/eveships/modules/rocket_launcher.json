@@ -1,0 +1,15 @@
+{
+  "id": "rocket_launcher",
+  "name": "Rocket Launcher I",
+  "category": "HIGH",
+  "group": "MISSILE_LAUNCHER",
+  "powergrid": 1.0,
+  "cpu": 10.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 4.0,
+  "attributes": {
+    "damageExplosive": 25.0,
+    "flightTime": 2.0,
+    "missileVelocity": 2250.0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "kinetic_energized_membrane",
+  "name": "Kinetic Energized Membrane I",
+  "category": "LOW",
+  "group": "HARDENER",
+  "powergrid": 1.0,
+  "cpu": 20.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "resistKineticBonus": 40.0
+  }
+}

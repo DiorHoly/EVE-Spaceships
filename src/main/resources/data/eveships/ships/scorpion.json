@@ -1,0 +1,43 @@
+{
+  "id": "scorpion",
+  "name": "Scorpion-class Battleship",
+  "race": "Caldari",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 8,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 9500.0,
+  "cpu": 750.0,
+  "capacitor": 5500.0,
+  "capacitorRechargeTime": 1100.0,
+  "shieldHP": 7700.0,
+  "armorHP": 6050.0,
+  "hullHP": 7150.0,
+  "shieldRechargeTime": 2500.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 94.0,
+  "signatureRadius": 440.0,
+  "mass": 103600000.0,
+  "agility": 0.116,
+  "cargoHold": 690.0,
+  "warpSpeed": 3.0,
+  "description": "The first Scorpion-class battleship was launched only a couple of years ago, and those that have been built are considered to be prototypes. Little is known of its capabilities, but what has been garnered suggests that the Scorpion is crammed to the brink with sophisticated hi-tech equipment that few can match.",
+  "boxWidth": 20.36,
+  "boxHeight": 10.4,
+  "boxLength": 22.69
+}

@@ -1,0 +1,43 @@
+{
+  "id": "omen_navy_issue",
+  "name": "Omen Navy Issue-class Cruiser",
+  "race": "Amarr",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 3,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 960.0,
+  "cpu": 335.0,
+  "capacitor": 1650.0,
+  "capacitorRechargeTime": 520.0,
+  "shieldHP": 1800.0,
+  "armorHP": 2550.0,
+  "hullHP": 2250.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 265.0,
+  "signatureRadius": 100.0,
+  "mass": 10850000.0,
+  "agility": 0.43,
+  "cargoHold": 400.0,
+  "warpSpeed": 4.0,
+  "description": "The Omen Navy Issue was originally conceived as a multipurpose search and rescue vessel with strong combat capabilities. In response to the increasing need for ships capable of countering frigate swarms, its designers additionally included a drone bay intended to give the ship a greater range of options when faced with mixed enemy squadrons. The end result is a somewhat more flexible offering than",
+  "boxWidth": 6.94,
+  "boxHeight": 6.71,
+  "boxLength": 19.07
+}

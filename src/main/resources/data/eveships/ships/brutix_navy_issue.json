@@ -1,0 +1,43 @@
+{
+  "id": "brutix_navy_issue",
+  "name": "Brutix Navy Issue-class Battlecruiser",
+  "race": "Gallente",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 4,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 1235.0,
+  "cpu": 455.0,
+  "capacitor": 3100.0,
+  "capacitorRechargeTime": 775.0,
+  "shieldHP": 5250.0,
+  "armorHP": 6750.0,
+  "hullHP": 7500.0,
+  "shieldRechargeTime": 1800.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 165.0,
+  "signatureRadius": 305.0,
+  "mass": 11800000.0,
+  "agility": 0.63,
+  "cargoHold": 475.0,
+  "warpSpeed": 3.5,
+  "description": "This ship was born out of the experience gained by the Federation after the launch of the Talos-Class Attack Battlecruiser. Sensing that the Brutix hull could be refined further, it was decided to remove all notion of active defense from it to favor improvements to its already significant damage potential. The final outcome of this experiment resulted in the Brutix Navy Issue, a vessel that alread",
+  "boxWidth": 16.31,
+  "boxHeight": 11.33,
+  "boxLength": 21.2
+}

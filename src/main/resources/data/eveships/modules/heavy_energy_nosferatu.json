@@ -1,0 +1,14 @@
+{
+  "id": "heavy_energy_nosferatu",
+  "name": "Heavy Energy Nosferatu I",
+  "category": "HIGH",
+  "group": "ELECTRONIC_WARFARE",
+  "powergrid": 20.0,
+  "cpu": 50.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 10.0,
+  "attributes": {
+    "neutAmount": 100.0,
+    "neutRange": 16000.0
+  }
+}

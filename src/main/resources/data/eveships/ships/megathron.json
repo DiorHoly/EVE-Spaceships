@@ -1,0 +1,43 @@
+{
+  "id": "megathron",
+  "name": "Megathron-class Battleship",
+  "race": "Gallente",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 4,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 15500.0,
+  "cpu": 600.0,
+  "capacitor": 6200.0,
+  "capacitorRechargeTime": 1250.0,
+  "shieldHP": 6300.0,
+  "armorHP": 6600.0,
+  "hullHP": 6800.0,
+  "shieldRechargeTime": 2500.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 120.0,
+  "signatureRadius": 380.0,
+  "mass": 98400000.0,
+  "agility": 0.115,
+  "cargoHold": 675.0,
+  "warpSpeed": 2.0,
+  "description": "Gallente battleship, a brutal close-range hybrid platform.",
+  "boxWidth": 9.45,
+  "boxHeight": 8.24,
+  "boxLength": 22.69
+}

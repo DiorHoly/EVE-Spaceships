@@ -1,0 +1,43 @@
+{
+  "id": "coercer_navy_issue",
+  "name": "Coercer Navy Issue-class Destroyer",
+  "race": "Amarr",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 2,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 73.0,
+  "cpu": 172.0,
+  "capacitor": 700.0,
+  "capacitorRechargeTime": 370.0,
+  "shieldHP": 1050.0,
+  "armorHP": 1350.0,
+  "hullHP": 1200.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 260.0,
+  "signatureRadius": 65.0,
+  "mass": 1650000.0,
+  "agility": 2.78,
+  "cargoHold": 375.0,
+  "warpSpeed": 4.5,
+  "description": "Imperial Navy ship design doctrine tends to return to the tried and tested approach of heavy armor and high-efficiency energy weapons regardless of advances in technology and experiments with tactics. The upgrade brief for the Coercer Navy Issue certainly exemplified this tendency, notably calling for heavily upgraded armor systems and significant improvements in the energy use and damage output o",
+  "boxWidth": 7.94,
+  "boxHeight": 3.33,
+  "boxLength": 19.44
+}

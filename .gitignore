@@ -1,0 +1,42 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+
+# Files from Forge MDK
+forge*changelog.txt
+
+# local diagnostics / stray files
+错误报告-*.zip
+*.log
+
+# companion mod EVE Industry is a separate project (own repo)
+/EVEIndustry/
+
+
+# repository tracks source only - local dev docs / marketing copy / art / asset tools stay untracked
+/CHANGELOG.md
+/PLAYTEST.md
+/MODRINTH_*
+/CREDITS.txt
+/tools/
+/icon.png
+/icon_*.png

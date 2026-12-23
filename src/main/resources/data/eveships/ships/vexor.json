@@ -1,0 +1,43 @@
+{
+  "id": "vexor",
+  "name": "Vexor-class Cruiser",
+  "race": "Gallente",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 4,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 700.0,
+  "cpu": 300.0,
+  "capacitor": 1450.0,
+  "capacitorRechargeTime": 482.5,
+  "shieldHP": 1100.0,
+  "armorHP": 2000.0,
+  "hullHP": 2000.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 195.0,
+  "signatureRadius": 145.0,
+  "mass": 11100000.0,
+  "agility": 0.56,
+  "cargoHold": 480.0,
+  "warpSpeed": 4.0,
+  "description": "The Vexor is a strong combat ship that is also geared to operate in a variety of other roles. The Vexor is especially useful for surveying in potentially hostile sectors as it can stay on duty for a very long time before having to return to base. Furthermore, it is well capable of defending itself against even concentrated attacks.",
+  "boxWidth": 8.5,
+  "boxHeight": 14.97,
+  "boxLength": 18.03
+}

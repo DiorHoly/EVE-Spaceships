@@ -1,0 +1,43 @@
+{
+  "id": "imperial_navy_slicer",
+  "name": "Imperial Navy Slicer-class Frigate",
+  "race": "Amarr",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 2,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 50.0,
+  "cpu": 125.0,
+  "capacitor": 500.0,
+  "capacitorRechargeTime": 250.0,
+  "shieldHP": 550.0,
+  "armorHP": 725.0,
+  "hullHP": 600.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 350.0,
+  "signatureRadius": 38.0,
+  "mass": 1003000.0,
+  "agility": 3.3,
+  "cargoHold": 130.0,
+  "warpSpeed": 5.0,
+  "description": "The Slicer is the Imperial Navy's pride and joy, and one of its biggest weapons in the continual fight against Matari insurgents. Boasting tremendous range and versatility in equipment fittings, a great deal of armor strength and a powerful capacitor, the skilled Slicer pilot is able to take out most frigates with ease.",
+  "boxWidth": 11.89,
+  "boxHeight": 3.58,
+  "boxLength": 12.76
+}

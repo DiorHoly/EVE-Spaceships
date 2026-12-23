@@ -1,0 +1,43 @@
+{
+  "id": "caldari_navy_hookbill",
+  "name": "Caldari Navy Hookbill-class Frigate",
+  "race": "Caldari",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 5,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 37.0,
+  "cpu": 165.0,
+  "capacitor": 300.0,
+  "capacitorRechargeTime": 150.0,
+  "shieldHP": 725.0,
+  "armorHP": 550.0,
+  "hullHP": 600.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 360.0,
+  "signatureRadius": 40.0,
+  "mass": 1081000.0,
+  "agility": 3.3,
+  "cargoHold": 140.0,
+  "warpSpeed": 5.0,
+  "description": "Long struggling with a reputation for being the ugly duckling of the Caldari ship repertoire, the Hookbill recently got a new lease on life, being upgraded from a routine patrol vessel into a fleet-standard frigate. With the advancements brought on by the upgrade, the time is nigh for this little slugger to prove itself on battlefields throughout Caldari space and beyond.",
+  "boxWidth": 12.31,
+  "boxHeight": 6.66,
+  "boxLength": 13.09
+}

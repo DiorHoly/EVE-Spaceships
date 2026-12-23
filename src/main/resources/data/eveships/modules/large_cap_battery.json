@@ -1,0 +1,13 @@
+{
+  "id": "large_cap_battery",
+  "name": "Large Cap Battery I",
+  "category": "MID",
+  "group": "ENGINEERING",
+  "powergrid": 10.0,
+  "cpu": 25.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "capacitorBonus": 700.0
+  }
+}

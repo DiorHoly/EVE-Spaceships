@@ -1,0 +1,13 @@
+{
+  "id": "large_trimark_pump",
+  "name": "Large Trimark Armor Pump I",
+  "category": "RIG",
+  "group": "RIG",
+  "powergrid": 0.0,
+  "cpu": 0.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "armorHPPct": 25.0
+  }
+}

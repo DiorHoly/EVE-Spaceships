@@ -1,0 +1,43 @@
+{
+  "id": "slasher",
+  "name": "Slasher-class Frigate",
+  "race": "Minmatar",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 4,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 36.0,
+  "cpu": 140.0,
+  "capacitor": 240.0,
+  "capacitorRechargeTime": 120.0,
+  "shieldHP": 350.0,
+  "armorHP": 300.0,
+  "hullHP": 300.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 430.0,
+  "signatureRadius": 30.0,
+  "mass": 1075000.0,
+  "agility": 2.83,
+  "cargoHold": 120.0,
+  "warpSpeed": 5.0,
+  "description": "The Slasher is cheap, but versatile. It's been manufactured en masse, making it one of the most common vessels in Minmatar space. The Slasher is extremely fast, with decent armaments, and is popular amongst budding pirates and smugglers.",
+  "boxWidth": 12.19,
+  "boxHeight": 5.54,
+  "boxLength": 12.65
+}

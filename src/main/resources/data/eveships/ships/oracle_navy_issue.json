@@ -1,0 +1,43 @@
+{
+  "id": "oracle_navy_issue",
+  "name": "Oracle Navy Issue-class Battlecruiser",
+  "race": "Amarr",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 3,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 1200.0,
+  "cpu": 345.0,
+  "capacitor": 3500.0,
+  "capacitorRechargeTime": 875.0,
+  "shieldHP": 2000.0,
+  "armorHP": 2700.0,
+  "hullHP": 2500.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 225.0,
+  "signatureRadius": 210.0,
+  "mass": 14760000.0,
+  "agility": 0.47,
+  "cargoHold": 500.0,
+  "warpSpeed": 3.5,
+  "description": "In YC128, rising tensions between the empires became one of the arguments made for economic reform within the Amarr Empire. Funding levied from holders as part of this reform was used by the Imperial Navy to develop the Oracle Navy Issue, a superior, more efficient version of the original design.",
+  "boxWidth": 5.79,
+  "boxHeight": 21.29,
+  "boxLength": 7.99
+}

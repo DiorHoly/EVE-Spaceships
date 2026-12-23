@@ -1,0 +1,14 @@
+{
+  "id": "large_emp_smartbomb_ii",
+  "name": "Large EMP Smartbomb II",
+  "category": "HIGH",
+  "group": "SMARTBOMB",
+  "powergrid": 1100.0,
+  "cpu": 80.0,
+  "capacitorUse": 220.0,
+  "cycleTime": 10.0,
+  "attributes": {
+    "damageEm": 300.0,
+    "smartbombRange": 60000.0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "thorax_navy_issue",
+  "name": "Thorax Navy Issue",
+  "race": "Gallente",
+  "hullClass": "CRUISER",
+  "techLevel": 2,
+  "slots": {
+    "high": 5,
+    "mid": 3,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 946.0,
+  "cpu": 330.0,
+  "capacitor": 1540.0,
+  "capacitorRechargeTime": 482.0,
+  "shieldHP": 1380.0,
+  "armorHP": 2185.0,
+  "hullHP": 2012.5,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 257.2,
+  "signatureRadius": 110.0,
+  "mass": 11910000.0,
+  "agility": 0.45,
+  "cargoHold": 480.0,
+  "warpSpeed": 3.0,
+  "description": "The Navy Issue Thorax is the Federation Navy's up-gunned cruiser, built around hybrid turret firepower.",
+  "boxWidth": 9.0,
+  "boxHeight": 6.41,
+  "boxLength": 19.63
+}

@@ -1,0 +1,43 @@
+{
+  "id": "caracal_navy_issue",
+  "name": "Caracal Navy Issue-class Cruiser",
+  "race": "Caldari",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 6,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 900.0,
+  "cpu": 465.0,
+  "capacitor": 1450.0,
+  "capacitorRechargeTime": 482.5,
+  "shieldHP": 3000.0,
+  "armorHP": 1950.0,
+  "hullHP": 2250.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 210.0,
+  "signatureRadius": 125.0,
+  "mass": 9600000.0,
+  "agility": 0.51,
+  "cargoHold": 450.0,
+  "warpSpeed": 4.0,
+  "description": "Created specifically in order to counter the ever-increasing numbers of pirate invaders in Caldari territories, the Navy Issue Caracal has performed admirably in its task. Sporting added defensive capability as well as increased fitting potential, it is seeing ever greater use in defense of the homeland.",
+  "boxWidth": 9.81,
+  "boxHeight": 6.91,
+  "boxLength": 21.38
+}

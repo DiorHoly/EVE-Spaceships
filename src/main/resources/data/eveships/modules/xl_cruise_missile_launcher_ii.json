@@ -1,0 +1,15 @@
+{
+  "id": "xl_cruise_missile_launcher_ii",
+  "name": "XL Cruise Missile Launcher II",
+  "category": "HIGH",
+  "group": "MISSILE_LAUNCHER",
+  "powergrid": 110000.0,
+  "cpu": 165.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 54.5,
+  "attributes": {
+    "damageKinetic": 3300.0,
+    "flightTime": 10.0,
+    "missileVelocity": 4700.0
+  }
+}

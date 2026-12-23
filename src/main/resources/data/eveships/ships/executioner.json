@@ -1,0 +1,43 @@
+{
+  "id": "executioner",
+  "name": "Executioner-class Frigate",
+  "race": "Amarr",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 3,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 45.0,
+  "cpu": 140.0,
+  "capacitor": 360.0,
+  "capacitorRechargeTime": 180.0,
+  "shieldHP": 250.0,
+  "armorHP": 450.0,
+  "hullHP": 350.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 410.0,
+  "signatureRadius": 31.0,
+  "mass": 1090000.0,
+  "agility": 2.85,
+  "cargoHold": 115.0,
+  "warpSpeed": 5.0,
+  "description": "The Executioner is another newly commissioned ship of the Amarr Imperial Navy. The Executioner was designed specially to counter the small, fast raider frigates of the Minmatar Republic; thus it is different from most Amarr ships in favoring speed over defenses. With the Executioner, the Amarrians have expanded their tactical capabilities on the battlefield.",
+  "boxWidth": 6.03,
+  "boxHeight": 2.2,
+  "boxLength": 9.92
+}

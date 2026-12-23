@@ -1,0 +1,43 @@
+{
+  "id": "coercer",
+  "name": "Coercer-class Destroyer",
+  "race": "Amarr",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 2,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 85.0,
+  "cpu": 168.0,
+  "capacitor": 700.0,
+  "capacitorRechargeTime": 370.0,
+  "shieldHP": 700.0,
+  "armorHP": 900.0,
+  "hullHP": 800.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 255.0,
+  "signatureRadius": 62.0,
+  "mass": 1650000.0,
+  "agility": 2.77,
+  "cargoHold": 375.0,
+  "warpSpeed": 4.5,
+  "description": "Noticing the alarming increase in Minmatar frigate fleets, the Imperial Navy made its plans for the Coercer, a vessel designed specifically to seek and destroy the droves of fast-moving frigate rebels.",
+  "boxWidth": 7.94,
+  "boxHeight": 3.33,
+  "boxLength": 19.44
+}

@@ -1,0 +1,13 @@
+{
+  "id": "cap_recharger",
+  "name": "Cap Recharger I",
+  "category": "MID",
+  "group": "ENGINEERING",
+  "powergrid": 1.0,
+  "cpu": 20.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "capacitorRechargeBonus": 20.0
+  }
+}

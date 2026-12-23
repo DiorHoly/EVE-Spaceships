@@ -1,0 +1,43 @@
+{
+  "id": "heron_navy_issue",
+  "name": "Heron Navy Issue-class Frigate",
+  "race": "Caldari",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 5,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 38.0,
+  "cpu": 220.0,
+  "capacitor": 300.0,
+  "capacitorRechargeTime": 150.0,
+  "shieldHP": 700.0,
+  "armorHP": 350.0,
+  "hullHP": 350.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 345.0,
+  "signatureRadius": 40.0,
+  "mass": 1150000.0,
+  "agility": 3.57,
+  "cargoHold": 400.0,
+  "warpSpeed": 5.0,
+  "description": "The basic Heron hull design has always served the Caldari well as a scout, survey and exploration ship but the Caldari Navy wished to optimize its upgraded Herons with enhanced missile systems and dedicated processing to support combat probing. The trade-off meant stripping out the specialized salvaging systems to make room for the Heron Navy Issue's combat upgrades.\n\nThe security of the State req",
+  "boxWidth": 11.25,
+  "boxHeight": 13.09,
+  "boxLength": 6.64
+}

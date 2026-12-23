@@ -1,0 +1,13 @@
+{
+  "id": "small_armor_repairer",
+  "name": "Small Armor Repairer I",
+  "category": "LOW",
+  "group": "ARMOR_REPAIRER",
+  "powergrid": 3.0,
+  "cpu": 6.0,
+  "capacitorUse": 8.0,
+  "cycleTime": 6.0,
+  "attributes": {
+    "armorRepairPerCycle": 60.0
+  }
+}

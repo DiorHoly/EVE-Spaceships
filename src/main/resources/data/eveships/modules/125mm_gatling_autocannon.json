@@ -1,0 +1,17 @@
+{
+  "id": "125mm_gatling_autocannon",
+  "name": "125mm Gatling AutoCannon I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 1.0,
+  "cpu": 5.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 3.0,
+  "attributes": {
+    "damageKinetic": 5.0,
+    "damageExplosive": 3.0,
+    "optimalRange": 900.0,
+    "falloffRange": 3500.0,
+    "trackingSpeed": 0.55
+  }
+}

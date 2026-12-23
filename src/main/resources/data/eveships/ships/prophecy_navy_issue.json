@@ -1,0 +1,43 @@
+{
+  "id": "prophecy_navy_issue",
+  "name": "Prophecy Navy Issue-class Battlecruiser",
+  "race": "Amarr",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 4,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 1300.0,
+  "cpu": 440.0,
+  "capacitor": 4000.0,
+  "capacitorRechargeTime": 1000.0,
+  "shieldHP": 4500.0,
+  "armorHP": 8250.0,
+  "hullHP": 6000.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 170.0,
+  "signatureRadius": 270.0,
+  "mass": 15300000.0,
+  "agility": 0.57,
+  "cargoHold": 400.0,
+  "warpSpeed": 3.5,
+  "description": "The latest iteration of an ancient and venerable warship design, the Prophecy Navy Issue is a return to the tried and true Amarr doctrine of super-heavy armor and powerful energy weapons. Capitalizing on the success of the Prophecy as a sturdy mainline doctrine, onboard drone control systems have also been streamlined, creating additional space to allow for more advanced crystal focusing technolog",
+  "boxWidth": 16.02,
+  "boxHeight": 8.13,
+  "boxLength": 20.47
+}

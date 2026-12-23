@@ -1,0 +1,15 @@
+{
+  "id": "xl_torpedo_launcher_ii",
+  "name": "XL Torpedo Launcher II",
+  "category": "HIGH",
+  "group": "MISSILE_LAUNCHER",
+  "powergrid": 110000.0,
+  "cpu": 165.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 41.0,
+  "attributes": {
+    "damageKinetic": 3960.0,
+    "flightTime": 6.0,
+    "missileVelocity": 1500.0
+  }
+}

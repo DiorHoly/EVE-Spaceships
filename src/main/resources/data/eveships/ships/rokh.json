@@ -1,0 +1,43 @@
+{
+  "id": "rokh",
+  "name": "Rokh-class Battleship",
+  "race": "Caldari",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 7,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 15000.0,
+  "cpu": 810.0,
+  "capacitor": 6000.0,
+  "capacitorRechargeTime": 1250.0,
+  "shieldHP": 9350.0,
+  "armorHP": 7700.0,
+  "hullHP": 8250.0,
+  "shieldRechargeTime": 2500.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 89.0,
+  "signatureRadius": 500.0,
+  "mass": 105300000.0,
+  "agility": 0.136,
+  "cargoHold": 820.0,
+  "warpSpeed": 3.0,
+  "description": "Having long suffered the lack of an adequate hybrid platform, the Caldari State's capsule pilots found themselves rejoicing as the Rokh's design specs were released. A fleet vessel if ever there was one, this far-reaching and durable beast is expected to see a great deal of service on battlefields near and far.",
+  "boxWidth": 4.98,
+  "boxHeight": 4.04,
+  "boxLength": 22.69
+}

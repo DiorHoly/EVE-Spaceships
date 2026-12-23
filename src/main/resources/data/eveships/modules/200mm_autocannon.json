@@ -1,0 +1,17 @@
+{
+  "id": "200mm_autocannon",
+  "name": "200mm AutoCannon I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 2.0,
+  "cpu": 7.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 2.4,
+  "attributes": {
+    "damageKinetic": 10.0,
+    "damageExplosive": 5.0,
+    "optimalRange": 1200.0,
+    "falloffRange": 4000.0,
+    "trackingSpeed": 0.37
+  }
+}

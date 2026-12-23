@@ -1,0 +1,43 @@
+{
+  "id": "tempest",
+  "name": "Tempest-class Battleship",
+  "race": "Minmatar",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 5,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 16000.0,
+  "cpu": 550.0,
+  "capacitor": 5400.0,
+  "capacitorRechargeTime": 1150.0,
+  "shieldHP": 7480.0,
+  "armorHP": 7700.0,
+  "hullHP": 7480.0,
+  "shieldRechargeTime": 2500.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 127.0,
+  "signatureRadius": 360.0,
+  "mass": 99500000.0,
+  "agility": 0.116,
+  "cargoHold": 780.0,
+  "warpSpeed": 3.0,
+  "description": "The Tempest is one of the Republic Fleet's key vessels; a versatile gunship proficient at long-range bombardment and capable of dishing out specialized types of damage with great effectiveness. A well-rounded squadron of Tempests has been proven time and time again to be an invaluable wild card in a fleet battle, one which opponents should ignore at their own peril.",
+  "boxWidth": 3.85,
+  "boxHeight": 21.42,
+  "boxLength": 22.69
+}

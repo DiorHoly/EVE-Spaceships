@@ -1,0 +1,13 @@
+{
+  "id": "capital_armor_repairer",
+  "name": "Capital Armor Repairer I",
+  "category": "LOW",
+  "group": "ARMOR_REPAIRER",
+  "powergrid": 125000.0,
+  "cpu": 75.0,
+  "capacitorUse": 240.0,
+  "cycleTime": 20.0,
+  "attributes": {
+    "armorRepairPerCycle": 8400.0
+  }
+}

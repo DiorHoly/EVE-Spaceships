@@ -1,0 +1,15 @@
+{
+  "id": "5mn_microwarpdrive",
+  "name": "5MN Microwarpdrive I",
+  "category": "MID",
+  "group": "PROPULSION",
+  "powergrid": 15.0,
+  "cpu": 25.0,
+  "capacitorUse": 45.0,
+  "cycleTime": 10.0,
+  "attributes": {
+    "speedMultiplier": 5.5,
+    "signatureMultiplier": 5.0,
+    "massAddition": 500000.0
+  }
+}

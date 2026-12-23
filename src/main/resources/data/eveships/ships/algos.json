@@ -1,0 +1,43 @@
+{
+  "id": "algos",
+  "name": "Algos-class Destroyer",
+  "race": "Gallente",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 3,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 55.0,
+  "cpu": 160.0,
+  "capacitor": 550.0,
+  "capacitorRechargeTime": 350.0,
+  "shieldHP": 800.0,
+  "armorHP": 850.0,
+  "hullHP": 950.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 245.0,
+  "signatureRadius": 72.0,
+  "mass": 1600000.0,
+  "agility": 2.85,
+  "cargoHold": 350.0,
+  "warpSpeed": 4.5,
+  "description": "The Algos, as is custom with the Gallente, relies on swiftness of action - preferably at a respectable distance - to accomplish its goals. In this it reflects well-honed Gallente values, which include taking independent action without taking forever to wait for a committee decision, and also doing so, if at all possible, in a fashion that allows for a nice, safe buffer for immediate retreat; becau",
+  "boxWidth": 8.8,
+  "boxHeight": 4.08,
+  "boxLength": 19.67
+}

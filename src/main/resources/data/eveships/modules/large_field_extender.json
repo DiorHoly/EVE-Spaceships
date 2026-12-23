@@ -1,0 +1,13 @@
+{
+  "id": "large_field_extender",
+  "name": "Large Core Defense Field Extender I",
+  "category": "RIG",
+  "group": "RIG",
+  "powergrid": 0.0,
+  "cpu": 0.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "shieldHPPct": 30.0
+  }
+}

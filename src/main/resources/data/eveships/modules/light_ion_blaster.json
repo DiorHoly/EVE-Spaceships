@@ -1,0 +1,17 @@
+{
+  "id": "light_ion_blaster",
+  "name": "Light Ion Blaster I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 4.0,
+  "cpu": 16.0,
+  "capacitorUse": 1.2,
+  "cycleTime": 2.6,
+  "attributes": {
+    "damageThermal": 7.0,
+    "damageKinetic": 6.0,
+    "optimalRange": 1500.0,
+    "falloffRange": 2200.0,
+    "trackingSpeed": 0.12
+  }
+}

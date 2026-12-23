@@ -1,0 +1,17 @@
+{
+  "id": "dual_heavy_beam_laser_ii",
+  "name": "Dual Heavy Beam Laser II",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 17.3,
+  "cpu": 47.0,
+  "capacitorUse": 4.0,
+  "cycleTime": 7.2,
+  "attributes": {
+    "damageEm": 30.0,
+    "damageThermal": 18.0,
+    "optimalRange": 35000.0,
+    "falloffRange": 7800.0,
+    "trackingSpeed": 0.01
+  }
+}

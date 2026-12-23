@@ -1,0 +1,43 @@
+{
+  "id": "raven_navy_issue",
+  "name": "Raven Navy Issue",
+  "race": "Caldari",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 2,
+  "slots": {
+    "high": 8,
+    "mid": 6,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 11550.0,
+  "cpu": 825.0,
+  "capacitor": 6600.0,
+  "capacitorRechargeTime": 1200.0,
+  "shieldHP": 8625.0,
+  "armorHP": 6900.0,
+  "hullHP": 7360.0,
+  "shieldRechargeTime": 2500.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 120.8,
+  "signatureRadius": 400.0,
+  "mass": 99300000.0,
+  "agility": 0.13,
+  "cargoHold": 665.0,
+  "warpSpeed": 2.0,
+  "description": "The Navy Issue Raven is the Caldari Navy's upgraded battleship, with extra armour and stronger shields.",
+  "boxWidth": 21.76,
+  "boxHeight": 6.47,
+  "boxLength": 22.69
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bestower",
+  "name": "Bestower-class Industrial",
+  "race": "Amarr",
+  "hullClass": "INDUSTRIAL",
+  "techLevel": 1,
+  "slots": {
+    "high": 2,
+    "mid": 3,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 90.0,
+  "cpu": 230.0,
+  "capacitor": 700.0,
+  "capacitorRechargeTime": 381.2,
+  "shieldHP": 450.0,
+  "armorHP": 850.0,
+  "hullHP": 940.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 110.0,
+  "signatureRadius": 215.0,
+  "mass": 13500000.0,
+  "agility": 0.95,
+  "cargoHold": 4800.0,
+  "warpSpeed": 3.5,
+  "description": "The Bestower has for decades been used by the Empire as a slave transport, shipping human labor between cultivated planets in Imperial space. As a proof to how reliable this class has been through the years, the Emperor has used an upgraded version of this very same class as transports for the Imperial Treasury. The Bestower has very thick armor and large cargo space.",
+  "boxWidth": 6.89,
+  "boxHeight": 10.17,
+  "boxLength": 24.93
+}

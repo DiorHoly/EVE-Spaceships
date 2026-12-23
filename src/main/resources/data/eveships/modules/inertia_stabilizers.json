@@ -1,0 +1,13 @@
+{
+  "id": "inertia_stabilizers",
+  "name": "Inertial Stabilizers I",
+  "category": "LOW",
+  "group": "ENGINEERING",
+  "powergrid": 1.0,
+  "cpu": 20.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "agilityBonus": -15.0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "harbinger_navy_issue",
+  "name": "Harbinger Navy Issue-class Battlecruiser",
+  "race": "Amarr",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 5,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 1625.0,
+  "cpu": 410.0,
+  "capacitor": 3500.0,
+  "capacitorRechargeTime": 875.0,
+  "shieldHP": 4500.0,
+  "armorHP": 7875.0,
+  "hullHP": 6750.0,
+  "shieldRechargeTime": 1800.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 175.0,
+  "signatureRadius": 270.0,
+  "mass": 15500000.0,
+  "agility": 0.52,
+  "cargoHold": 375.0,
+  "warpSpeed": 3.5,
+  "description": "While the Harbinger is a formidable vessel on its own, recent reports have raised its lack of flexibility as a noteworthy concern in the ever-shifting fleet tactic doctrines. Working hard to correct this problem, Imperial engineers came up with the improved Navy Issue variant. Boasting upgraded tracking systems, enhanced resilience and an advanced medium slot configuration layout, the Harbinger Na",
+  "boxWidth": 11.64,
+  "boxHeight": 4.27,
+  "boxLength": 21.29
+}

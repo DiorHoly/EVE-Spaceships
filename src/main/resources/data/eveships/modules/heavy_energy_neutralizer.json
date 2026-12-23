@@ -1,0 +1,14 @@
+{
+  "id": "heavy_energy_neutralizer",
+  "name": "Heavy Energy Neutralizer I",
+  "category": "HIGH",
+  "group": "ELECTRONIC_WARFARE",
+  "powergrid": 20.0,
+  "cpu": 40.0,
+  "capacitorUse": 100.0,
+  "cycleTime": 24.0,
+  "attributes": {
+    "neutAmount": 500.0,
+    "neutRange": 16000.0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dual_1000mm_railgun",
+  "name": "Dual 1000mm Railgun I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 110000.0,
+  "cpu": 115.0,
+  "capacitorUse": 120.0,
+  "cycleTime": 20.0,
+  "attributes": {
+    "damageKinetic": 1100.0,
+    "damageThermal": 550.0,
+    "optimalRange": 120000.0,
+    "falloffRange": 32000.0,
+    "trackingSpeed": 0.006
+  }
+}

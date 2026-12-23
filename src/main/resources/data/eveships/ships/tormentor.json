@@ -1,0 +1,43 @@
+{
+  "id": "tormentor",
+  "name": "Tormentor-class Frigate",
+  "race": "Amarr",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 3,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 50.0,
+  "cpu": 130.0,
+  "capacitor": 425.0,
+  "capacitorRechargeTime": 212.5,
+  "shieldHP": 350.0,
+  "armorHP": 500.0,
+  "hullHP": 400.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 335.0,
+  "signatureRadius": 35.0,
+  "mass": 1080000.0,
+  "agility": 3.1,
+  "cargoHold": 130.0,
+  "warpSpeed": 5.0,
+  "description": "The Tormentor has been in service for many decades. For most of that time it saw service as a mining ship, its size barring it from making any kind of impact on the battlefield. As with most Amarr ships, however, its strong defenses always made it a tough opponent to crack, and with recent advances in turret capacitor use and damage output, its lasers have now stopped digging into dead ore and are",
+  "boxWidth": 4.79,
+  "boxHeight": 11.17,
+  "boxLength": 12.04
+}

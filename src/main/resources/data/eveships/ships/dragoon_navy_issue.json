@@ -1,0 +1,43 @@
+{
+  "id": "dragoon_navy_issue",
+  "name": "Dragoon Navy Issue-class Destroyer",
+  "race": "Amarr",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 3,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 64.0,
+  "cpu": 170.0,
+  "capacitor": 600.0,
+  "capacitorRechargeTime": 275.0,
+  "shieldHP": 1125.0,
+  "armorHP": 1425.0,
+  "hullHP": 1275.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 255.0,
+  "signatureRadius": 66.0,
+  "mass": 1700000.0,
+  "agility": 2.73,
+  "cargoHold": 350.0,
+  "warpSpeed": 4.5,
+  "description": "In YC128, in response to rising military conflict, the Amarr Navy commissioned the development of a specialized destroyer. With growing unrest along the borders and rising conflict with the Minmatar, the Navy required a versatile ship for both military engagements and enforcing Imperial authority. \n\nThe result was the Dragoon Navy issue, a vessel that combines the Dragoon's ability to neutralize a",
+  "boxWidth": 7.46,
+  "boxHeight": 3.4,
+  "boxLength": 19.67
+}

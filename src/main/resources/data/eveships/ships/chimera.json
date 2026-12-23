@@ -1,0 +1,43 @@
+{
+  "id": "chimera",
+  "name": "Chimera-class Carrier",
+  "race": "Caldari",
+  "hullClass": "CARRIER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 7,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 450000.0,
+  "cpu": 825.0,
+  "capacitor": 50000.0,
+  "capacitorRechargeTime": 3840.0,
+  "shieldHP": 68000.0,
+  "armorHP": 61000.0,
+  "hullHP": 69400.0,
+  "shieldRechargeTime": 15000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 75.0,
+  "signatureRadius": 10065.0,
+  "mass": 1240000000.0,
+  "agility": 0.042,
+  "cargoHold": 2600.0,
+  "warpSpeed": 1.5,
+  "description": "The Chimera's design is based upon the Kairiola, a vessel holding tremendous historical significance for the Caldari. Initially a water freighter, the Kairiola was refitted in the days of the Gallente-Caldari war to act as a fighter carrier during the orbital bombardment of Caldari Prime. \n\nIt was most famously flown by the legendary Admiral Yakiya Tovil-Toba directly into Gallente Prime's atmosph",
+  "boxWidth": 10.88,
+  "boxHeight": 5.38,
+  "boxLength": 33.45
+}

@@ -1,0 +1,43 @@
+{
+  "id": "avatar",
+  "name": "Avatar-class Titan",
+  "race": "Amarr",
+  "hullClass": "TITAN",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 6,
+    "low": 8,
+    "rig": 3
+  },
+  "powergrid": 900000.0,
+  "cpu": 1250.0,
+  "capacitor": 250000.0,
+  "capacitorRechargeTime": 5000.0,
+  "shieldHP": 450000.0,
+  "armorHP": 550000.0,
+  "hullHP": 450000.0,
+  "shieldRechargeTime": 6000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 60.0,
+  "signatureRadius": 12000.0,
+  "mass": 2430000000.0,
+  "agility": 0.025,
+  "cargoHold": 5000.0,
+  "warpSpeed": 1.5,
+  "description": "Amarr titan, one of the most powerful vessels ever constructed.",
+  "boxWidth": 25.55,
+  "boxHeight": 26.15,
+  "boxLength": 55.25
+}

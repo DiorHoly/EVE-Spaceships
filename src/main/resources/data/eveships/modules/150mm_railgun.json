@@ -1,0 +1,17 @@
+{
+  "id": "150mm_railgun",
+  "name": "150mm Railgun I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 1.0,
+  "cpu": 8.0,
+  "capacitorUse": 0.9,
+  "cycleTime": 4.25,
+  "attributes": {
+    "damageKinetic": 5.0,
+    "damageThermal": 3.0,
+    "optimalRange": 9000.0,
+    "falloffRange": 3000.0,
+    "trackingSpeed": 0.075
+  }
+}

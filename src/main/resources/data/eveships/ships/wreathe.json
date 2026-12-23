@@ -1,0 +1,43 @@
+{
+  "id": "wreathe",
+  "name": "Wreathe-class Industrial",
+  "race": "Minmatar",
+  "hullClass": "INDUSTRIAL",
+  "techLevel": 1,
+  "slots": {
+    "high": 2,
+    "mid": 5,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 200.0,
+  "cpu": 320.0,
+  "capacitor": 350.0,
+  "capacitorRechargeTime": 207.5,
+  "shieldHP": 1140.0,
+  "armorHP": 1000.0,
+  "hullHP": 2250.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 140.0,
+  "signatureRadius": 155.0,
+  "mass": 10000000.0,
+  "agility": 0.81,
+  "cargoHold": 2900.0,
+  "warpSpeed": 3.5,
+  "description": "The Wreathe is an old hauler of the Minmatar Republic and one of the oldest ship designs still in use. The design of the Wreathe is very plain, which is the main reason for its longevity, but it also makes the ship incapable of handling anything but the most mundane tasks.",
+  "boxWidth": 9.44,
+  "boxHeight": 3.41,
+  "boxLength": 21.47
+}

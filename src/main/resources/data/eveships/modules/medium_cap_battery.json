@@ -1,0 +1,13 @@
+{
+  "id": "medium_cap_battery",
+  "name": "Medium Cap Battery I",
+  "category": "MID",
+  "group": "ENGINEERING",
+  "powergrid": 1.0,
+  "cpu": 15.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "capacitorBonus": 300.0
+  }
+}

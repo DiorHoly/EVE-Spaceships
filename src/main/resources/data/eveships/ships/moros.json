@@ -1,0 +1,43 @@
+{
+  "id": "moros",
+  "name": "Moros-class Dreadnought",
+  "race": "Gallente",
+  "hullClass": "DREADNOUGHT",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 4,
+    "low": 8,
+    "rig": 3
+  },
+  "powergrid": 660000.0,
+  "cpu": 750.0,
+  "capacitor": 54500.0,
+  "capacitorRechargeTime": 4000.0,
+  "shieldHP": 86800.0,
+  "armorHP": 104200.0,
+  "hullHP": 121500.0,
+  "shieldRechargeTime": 15000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 75.0,
+  "signatureRadius": 11300.0,
+  "mass": 1250000000.0,
+  "agility": 0.045,
+  "cargoHold": 2550.0,
+  "warpSpeed": 1.5,
+  "description": "The Gallente Moros is a dreadnought built for sieges: colossal armor, a huge powergrid and capital-scale firepower.",
+  "boxWidth": 11.77,
+  "boxHeight": 19.53,
+  "boxLength": 38.25
+}

@@ -1,0 +1,43 @@
+{
+  "id": "catalyst",
+  "name": "Catalyst-class Destroyer",
+  "race": "Gallente",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 2,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 60.0,
+  "cpu": 165.0,
+  "capacitor": 400.0,
+  "capacitorRechargeTime": 300.0,
+  "shieldHP": 350.0,
+  "armorHP": 600.0,
+  "hullHP": 550.0,
+  "shieldRechargeTime": 800.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 325.0,
+  "signatureRadius": 85.0,
+  "mass": 1600000.0,
+  "agility": 3.5,
+  "cargoHold": 450.0,
+  "warpSpeed": 4.5,
+  "description": "Gallente destroyer designed to deliver massive blaster damage.",
+  "boxWidth": 6.05,
+  "boxHeight": 4.98,
+  "boxLength": 19.41
+}

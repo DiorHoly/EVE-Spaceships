@@ -1,0 +1,43 @@
+{
+  "id": "merlin",
+  "name": "Merlin-class Frigate",
+  "race": "Caldari",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 4,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 45.0,
+  "cpu": 175.0,
+  "capacitor": 350.0,
+  "capacitorRechargeTime": 250.0,
+  "shieldHP": 500.0,
+  "armorHP": 400.0,
+  "hullHP": 350.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 310.0,
+  "signatureRadius": 40.0,
+  "mass": 1450000.0,
+  "agility": 4.3,
+  "cargoHold": 150.0,
+  "warpSpeed": 5.0,
+  "description": "Caldari shield-tanked frigate with a strong mid-slot layout for electronic warfare.",
+  "boxWidth": 13.49,
+  "boxHeight": 10.56,
+  "boxLength": 10.23
+}

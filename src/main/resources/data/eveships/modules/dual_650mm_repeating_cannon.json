@@ -1,0 +1,17 @@
+{
+  "id": "dual_650mm_repeating_cannon",
+  "name": "Dual 650mm Repeating Cannon I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 15.0,
+  "cpu": 36.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 7.5,
+  "attributes": {
+    "damageKinetic": 29.0,
+    "damageExplosive": 19.0,
+    "optimalRange": 3000.0,
+    "falloffRange": 12300.0,
+    "trackingSpeed": 0.02
+  }
+}

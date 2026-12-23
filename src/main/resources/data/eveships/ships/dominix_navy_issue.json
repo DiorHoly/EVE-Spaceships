@@ -1,0 +1,43 @@
+{
+  "id": "dominix_navy_issue",
+  "name": "Dominix Navy Issue-class Battleship",
+  "race": "Gallente",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 6,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 14500.0,
+  "cpu": 660.0,
+  "capacitor": 5500.0,
+  "capacitorRechargeTime": 1100.0,
+  "shieldHP": 10450.0,
+  "armorHP": 12100.0,
+  "hullHP": 12100.0,
+  "shieldRechargeTime": 3390.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 110.0,
+  "signatureRadius": 455.0,
+  "mass": 97100000.0,
+  "agility": 0.12,
+  "cargoHold": 845.0,
+  "warpSpeed": 3.0,
+  "description": "The Dominix Navy Issue's past is prominently interwoven with history, as it is known to have directly participated in the blockade and bombardment of Caldari Prime along with the Dracofeu orbital-class bomber two centuries ago. Engineered for capsule compliance, and refitted to serve more traditional combat roles, the Dominix Navy Issue today remains an extremely effective vessel and an invaluable",
+  "boxWidth": 8.59,
+  "boxHeight": 12.28,
+  "boxLength": 22.69
+}

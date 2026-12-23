@@ -1,0 +1,43 @@
+{
+  "id": "corax_navy_issue",
+  "name": "Corax Navy Issue-class Destroyer",
+  "race": "Caldari",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 5,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 53.0,
+  "cpu": 230.0,
+  "capacitor": 500.0,
+  "capacitorRechargeTime": 320.0,
+  "shieldHP": 1500.0,
+  "armorHP": 1125.0,
+  "hullHP": 1125.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 250.0,
+  "signatureRadius": 69.0,
+  "mass": 1750000.0,
+  "agility": 2.565,
+  "cargoHold": 450.0,
+  "warpSpeed": 4.5,
+  "description": "Following the handing over the adminstration of Jita to CONCORD in YC128, the Caldari State needed its people to rally around a new symbol of strength to help reassert its dominance following the loss of such an iconic system.\n\nThe iconic Corax was selected for a new and improved military variant that could lead the charge against the Gallente, a symbol that the Caldari could rally behind. With mo",
+  "boxWidth": 7.38,
+  "boxHeight": 4.03,
+  "boxLength": 19.41
+}

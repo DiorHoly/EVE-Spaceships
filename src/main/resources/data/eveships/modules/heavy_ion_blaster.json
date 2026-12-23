@@ -1,0 +1,17 @@
+{
+  "id": "heavy_ion_blaster",
+  "name": "Heavy Ion Blaster I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 10.0,
+  "cpu": 26.0,
+  "capacitorUse": 2.4,
+  "cycleTime": 4.6,
+  "attributes": {
+    "damageThermal": 14.0,
+    "damageKinetic": 10.0,
+    "optimalRange": 2400.0,
+    "falloffRange": 3200.0,
+    "trackingSpeed": 0.1
+  }
+}

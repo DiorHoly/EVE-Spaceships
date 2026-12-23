@@ -1,0 +1,43 @@
+{
+  "id": "hoarder",
+  "name": "Hoarder-class Industrial",
+  "race": "Minmatar",
+  "hullClass": "INDUSTRIAL",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 4,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 180.0,
+  "cpu": 300.0,
+  "capacitor": 600.0,
+  "capacitorRechargeTime": 277.5,
+  "shieldHP": 840.0,
+  "armorHP": 800.0,
+  "hullHP": 2100.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 130.0,
+  "signatureRadius": 185.0,
+  "mass": 10625000.0,
+  "agility": 0.85,
+  "cargoHold": 500.0,
+  "warpSpeed": 3.5,
+  "description": "Aside from being endowed with the usual carrying capabilities of haulers, the Hoarder possesses an extra cargo bay. That bay is a static-free, blast-proof chamber, and as such is meant to be dedicated solely to ferrying consumable charges of all kinds, including ammunition, missiles, capacitor charges, nanite paste and bombs.",
+  "boxWidth": 9.62,
+  "boxHeight": 6.33,
+  "boxLength": 21.64
+}

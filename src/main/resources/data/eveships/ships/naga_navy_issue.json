@@ -1,0 +1,43 @@
+{
+  "id": "naga_navy_issue",
+  "name": "Naga Navy Issue-class Battlecruiser",
+  "race": "Caldari",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 7,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 650.0,
+  "cpu": 475.0,
+  "capacitor": 2900.0,
+  "capacitorRechargeTime": 725.0,
+  "shieldHP": 2700.0,
+  "armorHP": 2000.0,
+  "hullHP": 2200.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 220.0,
+  "signatureRadius": 215.0,
+  "mass": 15000000.0,
+  "agility": 0.5,
+  "cargoHold": 700.0,
+  "warpSpeed": 3.5,
+  "description": "Faced with the prospect of maintaining order in Syndicate in YC128, a region beyond the reach of CONCORD, the Caldari Navy needed a new hard-hitting solution that would establish State authority through its intimidating presence alone. The Naga Navy Issue was commissioned in partnership with the megacorporations of the Mountain faction to ensure that the newly controlled region would witness the u",
+  "boxWidth": 6.63,
+  "boxHeight": 5.35,
+  "boxLength": 23.02
+}

@@ -1,0 +1,43 @@
+{
+  "id": "oracle",
+  "name": "Oracle-class Battlecruiser",
+  "race": "Amarr",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 3,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 1375.0,
+  "cpu": 345.0,
+  "capacitor": 3500.0,
+  "capacitorRechargeTime": 875.0,
+  "shieldHP": 1575.0,
+  "armorHP": 2160.0,
+  "hullHP": 1980.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 200.0,
+  "signatureRadius": 210.0,
+  "mass": 14760000.0,
+  "agility": 0.495,
+  "cargoHold": 500.0,
+  "warpSpeed": 3.5,
+  "description": "In YC 113 Empress Jamyl Sarum I challenged <a href=showinfo:30//500003>Amarr</a> ship manufacturers to build a new battlecruiser that would break the stalemate of the Empyrean War. Deviating from the doctrine of brute-force and heavy armor, the engineers at <a href=showinfo:2//1000066>Viziam</a> took inspiration from <a href=showinfo:30//500001>Caldari</a> history.\n<br>During the Gallente-Caldari ",
+  "boxWidth": 5.79,
+  "boxHeight": 21.29,
+  "boxLength": 7.99
+}

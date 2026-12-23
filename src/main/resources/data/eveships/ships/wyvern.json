@@ -1,0 +1,43 @@
+{
+  "id": "wyvern",
+  "name": "Wyvern-class Supercarrier",
+  "race": "Caldari",
+  "hullClass": "SUPERCARRIER",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 8,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 550000.0,
+  "cpu": 975.0,
+  "capacitor": 80000.0,
+  "capacitorRechargeTime": 5000.0,
+  "shieldHP": 500000.0,
+  "armorHP": 260000.0,
+  "hullHP": 250000.0,
+  "shieldRechargeTime": 20000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 75.0,
+  "signatureRadius": 19470.0,
+  "mass": 1700000000.0,
+  "agility": 0.036,
+  "cargoHold": 1740.0,
+  "warpSpeed": 1.5,
+  "description": "The Wyvern is based on documents detailing the design of the ancient Raata empire's seafaring flagship, the Oryioni-Haru. According to historical sources the ship was traditionally taken on parade runs between the continent of Tikiona and the Muriyuke archipelago, seat of the Emperor, and represented the pride and joy of what would one day become the Caldari State. Today's starfaring version gives",
+  "boxWidth": 7.38,
+  "boxHeight": 23.79,
+  "boxLength": 49.43
+}

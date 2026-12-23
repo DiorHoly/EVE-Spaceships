@@ -1,0 +1,43 @@
+{
+  "id": "talwar",
+  "name": "Talwar-class Destroyer",
+  "race": "Minmatar",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 3,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 51.0,
+  "cpu": 200.0,
+  "capacitor": 450.0,
+  "capacitorRechargeTime": 290.0,
+  "shieldHP": 850.0,
+  "armorHP": 800.0,
+  "hullHP": 800.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 255.0,
+  "signatureRadius": 60.0,
+  "mass": 1650000.0,
+  "agility": 2.9,
+  "cargoHold": 400.0,
+  "warpSpeed": 4.5,
+  "description": "The Talwar is redolent of the renowned Minmatar practicality in terms of battle. Irrespective of numbers, firepower and circumstances, their strategy when engaged in combat often revolves around the same central tenet: Stay untouchable as much as you can, either by sneaking around or rushing in, do as much damage as fast as you can, and get out before you get killed.\n\nAs such, the Talwar does not ",
+  "boxWidth": 7.94,
+  "boxHeight": 3.5,
+  "boxLength": 19.67
+}

@@ -1,0 +1,43 @@
+{
+  "id": "hyperion",
+  "name": "Hyperion-class Battleship",
+  "race": "Gallente",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 5,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 16000.0,
+  "cpu": 600.0,
+  "capacitor": 7200.0,
+  "capacitorRechargeTime": 1500.0,
+  "shieldHP": 8250.0,
+  "armorHP": 8800.0,
+  "hullHP": 9350.0,
+  "shieldRechargeTime": 2500.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 115.0,
+  "signatureRadius": 485.0,
+  "mass": 100200000.0,
+  "agility": 0.118,
+  "cargoHold": 845.0,
+  "warpSpeed": 3.0,
+  "description": "Recognizing the necessity for a blaster platform to round out their high-end arsenal, the Federation Navy brought in top-level talent to work on the Hyperion. The result: one of the most lethal and versatile gunboats ever to take to the dark skies.",
+  "boxWidth": 7.7,
+  "boxHeight": 9.73,
+  "boxLength": 22.69
+}

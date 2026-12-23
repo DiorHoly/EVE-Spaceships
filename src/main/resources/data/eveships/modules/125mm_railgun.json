@@ -1,0 +1,17 @@
+{
+  "id": "125mm_railgun",
+  "name": "125mm Railgun I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 1.0,
+  "cpu": 7.0,
+  "capacitorUse": 0.7,
+  "cycleTime": 3.2,
+  "attributes": {
+    "damageKinetic": 4.0,
+    "damageThermal": 2.5,
+    "optimalRange": 6000.0,
+    "falloffRange": 2500.0,
+    "trackingSpeed": 0.11
+  }
+}

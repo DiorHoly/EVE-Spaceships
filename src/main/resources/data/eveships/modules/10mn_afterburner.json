@@ -1,0 +1,14 @@
+{
+  "id": "10mn_afterburner",
+  "name": "10MN Afterburner I",
+  "category": "MID",
+  "group": "PROPULSION",
+  "powergrid": 12.0,
+  "cpu": 20.0,
+  "capacitorUse": 4.5,
+  "cycleTime": 10.0,
+  "attributes": {
+    "speedMultiplier": 1.35,
+    "massAddition": 5000000.0
+  }
+}

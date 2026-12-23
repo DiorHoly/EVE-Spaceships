@@ -1,0 +1,17 @@
+{
+  "id": "tachyon_beam_laser",
+  "name": "Tachyon Beam Laser I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 3250.0,
+  "cpu": 65.0,
+  "capacitorUse": 55.0,
+  "cycleTime": 9.0,
+  "attributes": {
+    "damageEm": 400.0,
+    "damageThermal": 180.0,
+    "optimalRange": 44000.0,
+    "falloffRange": 10000.0,
+    "trackingSpeed": 0.007
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "maelstrom",
+  "name": "Maelstrom-class Battleship",
+  "race": "Minmatar",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 7,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 18000.0,
+  "cpu": 640.0,
+  "capacitor": 6000.0,
+  "capacitorRechargeTime": 1250.0,
+  "shieldHP": 8800.0,
+  "armorHP": 8250.0,
+  "hullHP": 7700.0,
+  "shieldRechargeTime": 2500.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 120.0,
+  "signatureRadius": 400.0,
+  "mass": 103600000.0,
+  "agility": 0.111,
+  "cargoHold": 790.0,
+  "warpSpeed": 3.0,
+  "description": "With the Maelstrom, versatility is the name of the game. Its defensive capabilities make it ideally suited for small raid groups or solo work, while its hard hitting turret hardpoints present opportunities for untold carnage on the fleet battlefield.",
+  "boxWidth": 4.03,
+  "boxHeight": 12.54,
+  "boxLength": 22.69
+}

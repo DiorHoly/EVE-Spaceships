@@ -1,0 +1,17 @@
+{
+  "id": "light_neutron_blaster",
+  "name": "Light Neutron Blaster I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 3.0,
+  "cpu": 14.0,
+  "capacitorUse": 1.0,
+  "cycleTime": 2.2,
+  "attributes": {
+    "damageKinetic": 8.0,
+    "damageThermal": 6.0,
+    "optimalRange": 1300.0,
+    "falloffRange": 2000.0,
+    "trackingSpeed": 0.13
+  }
+}

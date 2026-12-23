@@ -1,0 +1,18 @@
+{
+  "id": "light_drone_bay",
+  "name": "Light Drone Bay I",
+  "category": "HIGH",
+  "group": "DRONE",
+  "powergrid": 15.0,
+  "cpu": 20.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 1.0,
+  "attributes": {
+    "droneCount": 2.0,
+    "droneDamageEm": 4.0,
+    "droneDamageThermal": 3.0,
+    "droneCycleTime": 2.0,
+    "droneRange": 30.0,
+    "droneSpeed": 0.55
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dual_giga_beam_laser",
+  "name": "Dual Giga Beam Laser I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 152500.0,
+  "cpu": 90.0,
+  "capacitorUse": 208.0,
+  "cycleTime": 15.0,
+  "attributes": {
+    "damageEm": 1250.0,
+    "damageThermal": 700.0,
+    "optimalRange": 100000.0,
+    "falloffRange": 42000.0,
+    "trackingSpeed": 0.004
+  }
+}

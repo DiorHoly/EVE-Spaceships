@@ -1,0 +1,43 @@
+{
+  "id": "maller",
+  "name": "Maller-class Cruiser",
+  "race": "Amarr",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 3,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 1150.0,
+  "cpu": 300.0,
+  "capacitor": 1625.0,
+  "capacitorRechargeTime": 465.0,
+  "shieldHP": 1000.0,
+  "armorHP": 2300.0,
+  "hullHP": 1700.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 205.0,
+  "signatureRadius": 130.0,
+  "mass": 13150000.0,
+  "agility": 0.476,
+  "cargoHold": 480.0,
+  "warpSpeed": 4.0,
+  "description": "Quite possibly the toughest cruiser in the galaxy, the Maller is a common sight in Amarrian Imperial Navy operations. It is mainly used for military duty, although a few can be found in the private sector acting as escort ships for very important dispatches.",
+  "boxWidth": 17.41,
+  "boxHeight": 13.16,
+  "boxLength": 18.03
+}

@@ -1,0 +1,17 @@
+{
+  "id": "150mm_light_autocannon",
+  "name": "150mm Light AutoCannon I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 2.0,
+  "cpu": 6.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 2.7,
+  "attributes": {
+    "damageKinetic": 7.0,
+    "damageExplosive": 4.0,
+    "optimalRange": 1000.0,
+    "falloffRange": 3800.0,
+    "trackingSpeed": 0.45
+  }
+}

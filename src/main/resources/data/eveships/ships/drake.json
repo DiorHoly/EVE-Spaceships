@@ -1,0 +1,43 @@
+{
+  "id": "drake",
+  "name": "Drake-class Battlecruiser",
+  "race": "Caldari",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 5,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 700.0,
+  "cpu": 430.0,
+  "capacitor": 2200.0,
+  "capacitorRechargeTime": 590.0,
+  "shieldHP": 3600.0,
+  "armorHP": 2200.0,
+  "hullHP": 2600.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 165.0,
+  "signatureRadius": 285.0,
+  "mass": 14010000.0,
+  "agility": 0.55,
+  "cargoHold": 450.0,
+  "warpSpeed": 2.5,
+  "description": "Caldari battlecruiser renowned for its thick and resilient shield tank.",
+  "boxWidth": 11.36,
+  "boxHeight": 4.62,
+  "boxLength": 23.02
+}

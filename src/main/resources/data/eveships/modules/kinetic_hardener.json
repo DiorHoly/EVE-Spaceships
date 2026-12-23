@@ -1,0 +1,13 @@
+{
+  "id": "kinetic_hardener",
+  "name": "Kinetic Hardener I",
+  "category": "LOW",
+  "group": "HARDENER",
+  "powergrid": 1.0,
+  "cpu": 18.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "resistKineticBonus": 35.0
+  }
+}

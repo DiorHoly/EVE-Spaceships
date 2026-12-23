@@ -1,0 +1,43 @@
+{
+  "id": "stabber_fleet_issue",
+  "name": "Stabber Fleet Issue-class Cruiser",
+  "race": "Minmatar",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 4,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 950.0,
+  "cpu": 340.0,
+  "capacitor": 1275.0,
+  "capacitorRechargeTime": 425.0,
+  "shieldHP": 2250.0,
+  "armorHP": 2700.0,
+  "hullHP": 2250.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 250.0,
+  "signatureRadius": 100.0,
+  "mass": 10810000.0,
+  "agility": 0.465,
+  "cargoHold": 450.0,
+  "warpSpeed": 4.0,
+  "description": "Responding to voices stating that the Stabber needed an upgrade to be viable as a fleet vessel of military standards, the Republic Fleet commissioned the creation of the Fleet Issue Stabber; a slower, hardier version of the original that packs quite a bit more firepower. Being as new as it is on the battlefield, the Fleet Issue Stabber hasn't seen many large engagements yet, but its engineers as w",
+  "boxWidth": 3.01,
+  "boxHeight": 4.96,
+  "boxLength": 18.03
+}

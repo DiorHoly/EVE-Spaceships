@@ -1,0 +1,14 @@
+{
+  "id": "reinforced_bulkheads",
+  "name": "Reinforced Bulkheads I",
+  "category": "LOW",
+  "group": "ENGINEERING",
+  "powergrid": 1.0,
+  "cpu": 35.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "hullHPPct": 15.0,
+    "agilityBonus": 200.0
+  }
+}

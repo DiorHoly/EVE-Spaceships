@@ -1,0 +1,17 @@
+{
+  "id": "ion_blaster_cannon",
+  "name": "Ion Blaster Cannon I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 15.4,
+  "cpu": 44.0,
+  "capacitorUse": 3.4,
+  "cycleTime": 6.75,
+  "attributes": {
+    "damageKinetic": 39.0,
+    "damageThermal": 20.0,
+    "optimalRange": 4200.0,
+    "falloffRange": 5200.0,
+    "trackingSpeed": 0.06
+  }
+}

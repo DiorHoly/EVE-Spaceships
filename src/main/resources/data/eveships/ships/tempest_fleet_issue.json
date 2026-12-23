@@ -1,0 +1,43 @@
+{
+  "id": "tempest_fleet_issue",
+  "name": "Tempest Fleet Issue-class Battleship",
+  "race": "Minmatar",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 5,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 17500.0,
+  "cpu": 580.0,
+  "capacitor": 5500.0,
+  "capacitorRechargeTime": 1150.0,
+  "shieldHP": 11220.0,
+  "armorHP": 11880.0,
+  "hullHP": 9900.0,
+  "shieldRechargeTime": 3390.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 130.0,
+  "signatureRadius": 350.0,
+  "mass": 103300000.0,
+  "agility": 0.115,
+  "cargoHold": 815.0,
+  "warpSpeed": 3.0,
+  "description": "The Fleet Tempest originally came into being as a variant licensed by the Fleet to Core Complexion Inc., who intended to improve on the existing design with their now-famous emphasis on strong defensive capability. The designer, one Enoksur Steidentet, performed so well in this task that the Fleet promptly bought all rights to the design back from him for undisclosed billions, catapulting his smal",
+  "boxWidth": 3.85,
+  "boxHeight": 21.42,
+  "boxLength": 22.69
+}

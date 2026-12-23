@@ -1,0 +1,43 @@
+{
+  "id": "armageddon",
+  "name": "Armageddon-class Battleship",
+  "race": "Amarr",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 4,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 13500.0,
+  "cpu": 550.0,
+  "capacitor": 6200.0,
+  "capacitorRechargeTime": 1100.0,
+  "shieldHP": 7480.0,
+  "armorHP": 9350.0,
+  "hullHP": 8800.0,
+  "shieldRechargeTime": 2500.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 100.0,
+  "signatureRadius": 450.0,
+  "mass": 105200000.0,
+  "agility": 0.13,
+  "cargoHold": 750.0,
+  "warpSpeed": 3.0,
+  "description": "The mighty Armageddon class is one of the enduring warhorses of the Amarr Empire. Once a juggernaut that steamrolled its way into battle, it has now taken on a more stately and calculated approach, sending out a web of drones in its place while it drains the enemy from a distance.",
+  "boxWidth": 4.49,
+  "boxHeight": 6.11,
+  "boxLength": 22.69
+}

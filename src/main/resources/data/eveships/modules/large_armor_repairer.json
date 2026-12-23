@@ -1,0 +1,13 @@
+{
+  "id": "large_armor_repairer",
+  "name": "Large Armor Repairer I",
+  "category": "LOW",
+  "group": "ARMOR_REPAIRER",
+  "powergrid": 170.0,
+  "cpu": 40.0,
+  "capacitorUse": 40.0,
+  "cycleTime": 10.0,
+  "attributes": {
+    "armorRepairPerCycle": 600.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "light_missile_launcher_ii",
+  "name": "Light Missile Launcher II",
+  "category": "HIGH",
+  "group": "MISSILE_LAUNCHER",
+  "powergrid": 3.3,
+  "cpu": 15.4,
+  "capacitorUse": 0.0,
+  "cycleTime": 14.25,
+  "attributes": {
+    "damageKinetic": 98.0,
+    "flightTime": 5.0,
+    "missileVelocity": 4125.0
+  }
+}

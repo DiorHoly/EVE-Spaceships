@@ -1,0 +1,13 @@
+{
+  "id": "medium_armor_repairer",
+  "name": "Medium Armor Repairer I",
+  "category": "LOW",
+  "group": "ARMOR_REPAIRER",
+  "powergrid": 18.0,
+  "cpu": 18.0,
+  "capacitorUse": 18.0,
+  "cycleTime": 9.0,
+  "attributes": {
+    "armorRepairPerCycle": 240.0
+  }
+}

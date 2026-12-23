@@ -1,0 +1,14 @@
+{
+  "id": "medium_shield_extender",
+  "name": "Medium Shield Extender I",
+  "category": "MID",
+  "group": "SHIELD_EXTENDER",
+  "powergrid": 2.0,
+  "cpu": 30.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "shieldHPBonus": 900.0,
+    "massAddition": 1000000.0
+  }
+}

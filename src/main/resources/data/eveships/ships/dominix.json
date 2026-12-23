@@ -1,0 +1,43 @@
+{
+  "id": "dominix",
+  "name": "Dominix-class Battleship",
+  "race": "Gallente",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 5,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 10000.0,
+  "cpu": 600.0,
+  "capacitor": 6000.0,
+  "capacitorRechargeTime": 1100.0,
+  "shieldHP": 7920.0,
+  "armorHP": 8800.0,
+  "hullHP": 9350.0,
+  "shieldRechargeTime": 2500.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 109.0,
+  "signatureRadius": 465.0,
+  "mass": 100250000.0,
+  "agility": 0.125,
+  "cargoHold": 750.0,
+  "warpSpeed": 3.0,
+  "description": "The Dominix is one of the old warhorses dating back to the Gallente-Caldari War. While no longer regarded as the king of the hill, it is by no means obsolete. Its formidable hulk and powerful drone arsenal means that anyone not in the largest and latest battleships will regret ever locking horns with it.",
+  "boxWidth": 8.59,
+  "boxHeight": 12.28,
+  "boxLength": 22.69
+}

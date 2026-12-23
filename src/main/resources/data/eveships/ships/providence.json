@@ -1,0 +1,43 @@
+{
+  "id": "providence",
+  "name": "Providence-class Freighter",
+  "race": "Amarr",
+  "hullClass": "FREIGHTER",
+  "techLevel": 1,
+  "slots": {
+    "high": 0,
+    "mid": 0,
+    "low": 3,
+    "rig": 0
+  },
+  "powergrid": 3.0,
+  "cpu": 1.0,
+  "capacitor": 3750.0,
+  "capacitorRechargeTime": 231.0,
+  "shieldHP": 12000.0,
+  "armorHP": 55200.0,
+  "hullHP": 120000.0,
+  "shieldRechargeTime": 6000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 70.0,
+  "signatureRadius": 10515.0,
+  "mass": 900000000.0,
+  "agility": 0.062,
+  "cargoHold": 435000.0,
+  "warpSpeed": 1.5,
+  "description": "Even though characteristically last in the race to create a working prototype of new technology, the Empire's engineers spared no effort in bringing the Providence into the world. While the massive potential for profit from the capsuleer market is said to have been what eventually made the stolid Empire decide to involve themselves in the freighter business, their brainchild is by no means the run",
+  "boxWidth": 7.38,
+  "boxHeight": 4.61,
+  "boxLength": 32.48
+}

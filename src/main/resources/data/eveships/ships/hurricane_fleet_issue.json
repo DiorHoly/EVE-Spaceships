@@ -1,0 +1,43 @@
+{
+  "id": "hurricane_fleet_issue",
+  "name": "Hurricane Fleet Issue-class Battlecruiser",
+  "race": "Minmatar",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 4,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 1380.0,
+  "cpu": 420.0,
+  "capacitor": 2300.0,
+  "capacitorRechargeTime": 575.0,
+  "shieldHP": 6750.0,
+  "armorHP": 6750.0,
+  "hullHP": 5250.0,
+  "shieldRechargeTime": 1800.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 185.0,
+  "signatureRadius": 250.0,
+  "mass": 12800000.0,
+  "agility": 0.61,
+  "cargoHold": 425.0,
+  "warpSpeed": 3.5,
+  "description": "In YC 115, after much heated discussion, CONCORD issued a decree stating the Hurricane-Class Battlecruiser was far too effective to stay under its current technological label, and demanded the Minmatar Republic to either cease production or sort it as a more technologically advanced craft. The Tribal Council grudgingly complied by releasing a simplified version of the Hurricane, then quickly explo",
+  "boxWidth": 9.73,
+  "boxHeight": 3.23,
+  "boxLength": 22.59
+}

@@ -1,0 +1,13 @@
+{
+  "id": "reactor_control_unit_ii",
+  "name": "Reactor Control Unit II",
+  "category": "LOW",
+  "group": "ENGINEERING",
+  "powergrid": 0.0,
+  "cpu": 22.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "powergridPct": 15.0
+  }
+}

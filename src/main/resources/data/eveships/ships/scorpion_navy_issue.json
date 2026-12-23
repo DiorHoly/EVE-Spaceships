@@ -1,0 +1,43 @@
+{
+  "id": "scorpion_navy_issue",
+  "name": "Scorpion Navy Issue-class Battleship",
+  "race": "Caldari",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 8,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 11000.0,
+  "cpu": 780.0,
+  "capacitor": 5500.0,
+  "capacitorRechargeTime": 1100.0,
+  "shieldHP": 12650.0,
+  "armorHP": 9350.0,
+  "hullHP": 9900.0,
+  "shieldRechargeTime": 3390.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 103.0,
+  "signatureRadius": 465.0,
+  "mass": 103600000.0,
+  "agility": 0.125,
+  "cargoHold": 815.0,
+  "warpSpeed": 3.0,
+  "description": "This ship's design represents a radical turnaround in Caldari philosophy, particularly when compared to that of its regular Scorpion-class counterpart. Abandoning the concept of an electronic warfare platform, this vessel's creators instead set their sights on direct combat, with superior shielding and offensive capabilities giving this monster the undeniable upper hand in a vast range of tactical",
+  "boxWidth": 20.36,
+  "boxHeight": 10.4,
+  "boxLength": 22.69
+}

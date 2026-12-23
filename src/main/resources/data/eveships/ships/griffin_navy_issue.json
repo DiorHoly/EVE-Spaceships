@@ -1,0 +1,43 @@
+{
+  "id": "griffin_navy_issue",
+  "name": "Griffin Navy Issue-class Frigate",
+  "race": "Caldari",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 5,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 40.0,
+  "cpu": 180.0,
+  "capacitor": 425.0,
+  "capacitorRechargeTime": 212.5,
+  "shieldHP": 700.0,
+  "armorHP": 400.0,
+  "hullHP": 500.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 335.0,
+  "signatureRadius": 38.0,
+  "mass": 1056000.0,
+  "agility": 3.45,
+  "cargoHold": 260.0,
+  "warpSpeed": 5.0,
+  "description": "The Griffin Navy Issue represents a new experiment in close-range tactics from the Caldari Navy. Combining deadly hybrid weapon systems with electronic countermeasure drones has allowed the Griffin Navy Issue to surprise hostile forces with uncharacteristically aggressive tactics.",
+  "boxWidth": 7.39,
+  "boxHeight": 13.68,
+  "boxLength": 11.96
+}

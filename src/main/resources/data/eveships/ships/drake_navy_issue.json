@@ -1,0 +1,43 @@
+{
+  "id": "drake_navy_issue",
+  "name": "Drake Navy Issue-class Battlecruiser",
+  "race": "Caldari",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 6,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 950.0,
+  "cpu": 550.0,
+  "capacitor": 2500.0,
+  "capacitorRechargeTime": 625.0,
+  "shieldHP": 8250.0,
+  "armorHP": 4875.0,
+  "hullHP": 5625.0,
+  "shieldRechargeTime": 1800.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 180.0,
+  "signatureRadius": 295.0,
+  "mass": 13500000.0,
+  "agility": 0.53,
+  "cargoHold": 450.0,
+  "warpSpeed": 3.5,
+  "description": "After the resounding success tied to the launch of the Drake-class Battlecruiser, the Caldari Navy signed up a massive order to acquire a specific version for its own arsenals. The outcome, the Drake Navy Issue, while sharing a similar look with its step-father, serves a completely different purpose on the battlefield. Being more mobile, able to project missiles more effectively at range, against ",
+  "boxWidth": 11.36,
+  "boxHeight": 4.62,
+  "boxLength": 23.02
+}

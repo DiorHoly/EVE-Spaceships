@@ -1,0 +1,43 @@
+{
+  "id": "aeon",
+  "name": "Aeon-class Supercarrier",
+  "race": "Amarr",
+  "hullClass": "SUPERCARRIER",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 4,
+    "low": 8,
+    "rig": 3
+  },
+  "powergrid": 925000.0,
+  "cpu": 725.0,
+  "capacitor": 90000.0,
+  "capacitorRechargeTime": 5630.0,
+  "shieldHP": 230000.0,
+  "armorHP": 490000.0,
+  "hullHP": 270000.0,
+  "shieldRechargeTime": 20000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 80.0,
+  "signatureRadius": 18870.0,
+  "mass": 1780000000.0,
+  "agility": 0.035,
+  "cargoHold": 1650.0,
+  "warpSpeed": 1.5,
+  "description": "Ships like the Aeon have been with the Empire for a long time. They have remained a mainstay of Amarr expansion as, hopeful for a new beginning beyond the blasted horizon, whole cities of settlers sojourn from their time-worn homesteads to try their luck on infant worlds. The Aeon represents the largest ship of its kind in the history of the Empire, capable of functioning as a mobile citadel in ad",
+  "boxWidth": 10.58,
+  "boxHeight": 11.27,
+  "boxLength": 51.52
+}

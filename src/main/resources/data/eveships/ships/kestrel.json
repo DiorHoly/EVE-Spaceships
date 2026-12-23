@@ -1,0 +1,43 @@
+{
+  "id": "kestrel",
+  "name": "Kestrel-class Frigate",
+  "race": "Caldari",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 4,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 45.0,
+  "cpu": 180.0,
+  "capacitor": 330.0,
+  "capacitorRechargeTime": 165.0,
+  "shieldHP": 500.0,
+  "armorHP": 350.0,
+  "hullHP": 400.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 325.0,
+  "signatureRadius": 38.0,
+  "mass": 1113000.0,
+  "agility": 3.27,
+  "cargoHold": 160.0,
+  "warpSpeed": 5.0,
+  "description": "The Kestrel is a heavy missile boat with one of the most sophisticated sensor arrays around. Interestingly enough, it has been used by both the Caldari Navy and several wealthy trade corporations as a cargo-hauling vessel. It is one of few trading vessels with good punching power, making it ideal for solo trade-runs in dangerous areas. The Kestrel was designed so that it could take up to four miss",
+  "boxWidth": 14.12,
+  "boxHeight": 3.53,
+  "boxLength": 11.13
+}

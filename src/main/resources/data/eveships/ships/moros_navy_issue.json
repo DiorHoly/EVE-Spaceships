@@ -1,0 +1,43 @@
+{
+  "id": "moros_navy_issue",
+  "name": "Moros Navy Issue-class Dreadnought",
+  "race": "Gallente",
+  "hullClass": "DREADNOUGHT",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 5,
+    "low": 8,
+    "rig": 3
+  },
+  "powergrid": 680000.0,
+  "cpu": 800.0,
+  "capacitor": 54500.0,
+  "capacitorRechargeTime": 4000.0,
+  "shieldHP": 130200.0,
+  "armorHP": 156300.0,
+  "hullHP": 182250.0,
+  "shieldRechargeTime": 15000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 75.0,
+  "signatureRadius": 11300.0,
+  "mass": 1250000000.0,
+  "agility": 0.045,
+  "cargoHold": 2550.0,
+  "warpSpeed": 1.5,
+  "description": "The shift of Gallente naval doctrine from over-reliance on drones to an acceptance of the reality that heavy guns mounted on well-protected platforms are a key element in winning fleet actions in space is dramatically illustrated by the changing role of the venerable Moros-class dreadnought. Once a vessel that was essentially a super-heavy drone carrier, the Moros-class has fallen into line with o",
+  "boxWidth": 11.77,
+  "boxHeight": 19.53,
+  "boxLength": 38.25
+}

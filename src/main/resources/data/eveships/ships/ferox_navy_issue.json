@@ -1,0 +1,43 @@
+{
+  "id": "ferox_navy_issue",
+  "name": "Ferox Navy Issue-class Battlecruiser",
+  "race": "Caldari",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 7,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 1150.0,
+  "cpu": 515.0,
+  "capacitor": 2900.0,
+  "capacitorRechargeTime": 725.0,
+  "shieldHP": 7875.0,
+  "armorHP": 5250.0,
+  "hullHP": 6000.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 170.0,
+  "signatureRadius": 325.0,
+  "mass": 14250000.0,
+  "agility": 0.69,
+  "cargoHold": 475.0,
+  "warpSpeed": 3.5,
+  "description": "While the Ferox had long been a key ship in Caldari Navy fleets, new ambush tactics were beginning to expose weaknesses in the standard doctrines. The navy needed a ship capable of withstanding a surprise assault from multiple vessels, with firepower to match. This time, the Caldari weren't designing an elegant hunter that could kill at range – they needed a monster with heavy defenses and claws s",
+  "boxWidth": 12.13,
+  "boxHeight": 6.56,
+  "boxLength": 21.75
+}

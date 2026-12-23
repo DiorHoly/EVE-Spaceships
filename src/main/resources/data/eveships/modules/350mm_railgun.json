@@ -1,0 +1,17 @@
+{
+  "id": "350mm_railgun",
+  "name": "350mm Railgun I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 18.0,
+  "cpu": 30.0,
+  "capacitorUse": 3.0,
+  "cycleTime": 7.0,
+  "attributes": {
+    "damageKinetic": 28.0,
+    "damageThermal": 14.0,
+    "optimalRange": 28000.0,
+    "falloffRange": 12000.0,
+    "trackingSpeed": 0.02
+  }
+}

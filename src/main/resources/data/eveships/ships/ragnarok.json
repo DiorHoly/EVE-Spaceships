@@ -1,0 +1,43 @@
+{
+  "id": "ragnarok",
+  "name": "Ragnarok-class Titan",
+  "race": "Minmatar",
+  "hullClass": "TITAN",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 7,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 965000.0,
+  "cpu": 1050.0,
+  "capacitor": 125000.0,
+  "capacitorRechargeTime": 6940.0,
+  "shieldHP": 630000.0,
+  "armorHP": 390000.0,
+  "hullHP": 280000.0,
+  "shieldRechargeTime": 20000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 80.0,
+  "signatureRadius": 22430.0,
+  "mass": 2200000000.0,
+  "agility": 0.036,
+  "cargoHold": 15000.0,
+  "warpSpeed": 1.5,
+  "description": "The liberty of our people is solely our responsibility. Tempting as it is to foist this burden upon our well-wishers, we must never forget that the onus of our emancipation rests with us and us alone.\n\nFor too long, our proud people have been subjugated to the whims of enslavers, forced to endure relentless suffering and humiliation at the hands of people whose motivations, masked though they may ",
+  "boxWidth": 6.05,
+  "boxHeight": 9.6,
+  "boxLength": 55.25
+}

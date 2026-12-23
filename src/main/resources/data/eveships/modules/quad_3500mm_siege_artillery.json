@@ -1,0 +1,17 @@
+{
+  "id": "quad_3500mm_siege_artillery",
+  "name": "Quad 3500mm Siege Artillery I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 125000.0,
+  "cpu": 70.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 30.0,
+  "attributes": {
+    "damageKinetic": 1900.0,
+    "damageExplosive": 1250.0,
+    "optimalRange": 94000.0,
+    "falloffRange": 90000.0,
+    "trackingSpeed": 0.003
+  }
+}

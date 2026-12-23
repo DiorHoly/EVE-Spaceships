@@ -1,0 +1,17 @@
+{
+  "id": "small_focused_beam_laser",
+  "name": "Small Focused Beam Laser I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 4.0,
+  "cpu": 10.0,
+  "capacitorUse": 1.0,
+  "cycleTime": 3.6,
+  "attributes": {
+    "damageEm": 8.0,
+    "damageThermal": 4.0,
+    "optimalRange": 7000.0,
+    "falloffRange": 3000.0,
+    "trackingSpeed": 0.09
+  }
+}

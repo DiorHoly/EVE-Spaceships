@@ -1,0 +1,43 @@
+{
+  "id": "condor",
+  "name": "Condor-class Frigate",
+  "race": "Caldari",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 4,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 35.0,
+  "cpu": 185.0,
+  "capacitor": 300.0,
+  "capacitorRechargeTime": 150.0,
+  "shieldHP": 400.0,
+  "armorHP": 250.0,
+  "hullHP": 250.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 400.0,
+  "signatureRadius": 33.0,
+  "mass": 1100000.0,
+  "agility": 2.9,
+  "cargoHold": 130.0,
+  "warpSpeed": 5.0,
+  "description": "The Condor is fast and agile. It has limited cargo space so it's not very suitable for trading or mining. It is best used as an assault vessel in a hit-and-run type of operations.",
+  "boxWidth": 9.68,
+  "boxHeight": 6.61,
+  "boxLength": 12.87
+}

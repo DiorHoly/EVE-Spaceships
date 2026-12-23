@@ -1,0 +1,43 @@
+{
+  "id": "thrasher",
+  "name": "Thrasher-class Destroyer",
+  "race": "Minmatar",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 3,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 60.0,
+  "cpu": 160.0,
+  "capacitor": 400.0,
+  "capacitorRechargeTime": 300.0,
+  "shieldHP": 400.0,
+  "armorHP": 550.0,
+  "hullHP": 500.0,
+  "shieldRechargeTime": 800.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 340.0,
+  "signatureRadius": 80.0,
+  "mass": 1750000.0,
+  "agility": 3.4,
+  "cargoHold": 450.0,
+  "warpSpeed": 4.5,
+  "description": "Minmatar destroyer that packs a wall of rapid-fire autocannons.",
+  "boxWidth": 4.88,
+  "boxHeight": 4.47,
+  "boxLength": 19.21
+}

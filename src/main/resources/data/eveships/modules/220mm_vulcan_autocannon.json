@@ -1,0 +1,17 @@
+{
+  "id": "220mm_vulcan_autocannon",
+  "name": "220mm Vulcan AutoCannon I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 5.0,
+  "cpu": 9.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 2.6,
+  "attributes": {
+    "damageKinetic": 14.0,
+    "damageExplosive": 8.0,
+    "optimalRange": 1500.0,
+    "falloffRange": 5000.0,
+    "trackingSpeed": 0.3
+  }
+}

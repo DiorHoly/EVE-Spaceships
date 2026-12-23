@@ -1,0 +1,17 @@
+{
+  "id": "425mm_autocannon",
+  "name": "425mm AutoCannon I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 16.0,
+  "cpu": 28.0,
+  "capacitorUse": 2.0,
+  "cycleTime": 6.0,
+  "attributes": {
+    "damageExplosive": 20.0,
+    "damageKinetic": 16.0,
+    "optimalRange": 6000.0,
+    "falloffRange": 12000.0,
+    "trackingSpeed": 0.03
+  }
+}

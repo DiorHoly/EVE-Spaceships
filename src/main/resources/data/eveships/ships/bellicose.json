@@ -1,0 +1,43 @@
+{
+  "id": "bellicose",
+  "name": "Bellicose-class Cruiser",
+  "race": "Minmatar",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 5,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 780.0,
+  "cpu": 400.0,
+  "capacitor": 1200.0,
+  "capacitorRechargeTime": 427.5,
+  "shieldHP": 1400.0,
+  "armorHP": 1200.0,
+  "hullHP": 1500.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 260.0,
+  "signatureRadius": 120.0,
+  "mass": 11550000.0,
+  "agility": 0.51,
+  "cargoHold": 315.0,
+  "warpSpeed": 4.0,
+  "description": "Being a highly versatile class of Minmatar ships, the Bellicose has been used as a combat juggernaut as well as a support ship for wings of frigates. While not quite in the league of newer navy cruisers, the Bellicose is still a very solid ship for most purposes, especially in terms of long range combat.",
+  "boxWidth": 6.06,
+  "boxHeight": 9.65,
+  "boxLength": 18.17
+}

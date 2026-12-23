@@ -1,0 +1,14 @@
+{
+  "id": "warp_disruptor_ii",
+  "name": "Warp Disruptor II",
+  "category": "MID",
+  "group": "ELECTRONIC_WARFARE",
+  "powergrid": 1.0,
+  "cpu": 50.0,
+  "capacitorUse": 5.0,
+  "cycleTime": 5.0,
+  "attributes": {
+    "disruptRange": 24000.0,
+    "disruptStrength": 1.0
+  }
+}

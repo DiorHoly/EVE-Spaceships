@@ -1,0 +1,17 @@
+{
+  "id": "heavy_pulse_laser",
+  "name": "Heavy Pulse Laser I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 11.0,
+  "cpu": 23.0,
+  "capacitorUse": 1.8,
+  "cycleTime": 5.25,
+  "attributes": {
+    "damageEm": 20.0,
+    "damageThermal": 14.0,
+    "optimalRange": 8400.0,
+    "falloffRange": 4000.0,
+    "trackingSpeed": 0.055
+  }
+}

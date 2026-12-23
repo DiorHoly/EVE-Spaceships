@@ -1,0 +1,43 @@
+{
+  "id": "thorax",
+  "name": "Thorax-class Cruiser",
+  "race": "Gallente",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 3,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 860.0,
+  "cpu": 300.0,
+  "capacitor": 1400.0,
+  "capacitorRechargeTime": 482.0,
+  "shieldHP": 1200.0,
+  "armorHP": 1900.0,
+  "hullHP": 1750.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 245.0,
+  "signatureRadius": 110.0,
+  "mass": 11910000.0,
+  "agility": 0.45,
+  "cargoHold": 480.0,
+  "warpSpeed": 3.0,
+  "description": "Gallente cruiser with powerful hybrid turret platforms.",
+  "boxWidth": 9.0,
+  "boxHeight": 6.41,
+  "boxLength": 19.63
+}

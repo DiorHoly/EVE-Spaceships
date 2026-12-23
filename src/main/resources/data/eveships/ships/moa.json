@@ -1,0 +1,43 @@
+{
+  "id": "moa",
+  "name": "Moa-class Cruiser",
+  "race": "Caldari",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 5,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 850.0,
+  "cpu": 380.0,
+  "capacitor": 1550.0,
+  "capacitorRechargeTime": 490.0,
+  "shieldHP": 2500.0,
+  "armorHP": 1000.0,
+  "hullHP": 1500.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 190.0,
+  "signatureRadius": 135.0,
+  "mass": 12000000.0,
+  "agility": 0.52,
+  "cargoHold": 450.0,
+  "warpSpeed": 4.0,
+  "description": "The Moa was designed as an all-out combat ship, and its heavy armament allows the Moa to tackle almost anything that floats in space. In contrast to its nemesis the Thorax, the Moa is most effective at long range where its railguns can rain death upon foes.",
+  "boxWidth": 12.75,
+  "boxHeight": 11.68,
+  "boxLength": 20.23
+}

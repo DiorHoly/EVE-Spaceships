@@ -1,0 +1,14 @@
+{
+  "id": "magnetic_field_stabilizer_ii",
+  "name": "Magnetic Field Stabilizer II",
+  "category": "LOW",
+  "group": "DAMAGE_MOD",
+  "powergrid": 1.0,
+  "cpu": 30.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "damageBonusPct": 10.0,
+    "rofBonusPct": 10.5
+  }
+}

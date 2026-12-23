@@ -1,0 +1,17 @@
+{
+  "id": "focused_medium_beam_laser",
+  "name": "Focused Medium Beam Laser I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 9.0,
+  "cpu": 18.0,
+  "capacitorUse": 1.6,
+  "cycleTime": 4.8,
+  "attributes": {
+    "damageEm": 14.0,
+    "damageThermal": 8.0,
+    "optimalRange": 13000.0,
+    "falloffRange": 5000.0,
+    "trackingSpeed": 0.045
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "quad_800mm_repeating_cannon_ii",
+  "name": "Quad 800mm Repeating Cannon II",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 110000.0,
+  "cpu": 54.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 4.0,
+  "attributes": {
+    "damageKinetic": 286.0,
+    "damageExplosive": 187.0,
+    "optimalRange": 22000.0,
+    "falloffRange": 23000.0,
+    "trackingSpeed": 0.009
+  }
+}

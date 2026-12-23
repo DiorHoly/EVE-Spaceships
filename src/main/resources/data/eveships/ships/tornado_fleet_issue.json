@@ -1,0 +1,43 @@
+{
+  "id": "tornado_fleet_issue",
+  "name": "Tornado Fleet Issue-class Battlecruiser",
+  "race": "Minmatar",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 6,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 865.0,
+  "cpu": 375.0,
+  "capacitor": 2700.0,
+  "capacitorRechargeTime": 675.0,
+  "shieldHP": 2400.0,
+  "armorHP": 2250.0,
+  "hullHP": 2250.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 280.0,
+  "signatureRadius": 195.0,
+  "mass": 15228000.0,
+  "agility": 0.52,
+  "cargoHold": 600.0,
+  "warpSpeed": 3.5,
+  "description": "With the specter of Conquest technology on the horizon in YC128, the Republic Fleet issued a request for a new Battlecruiser that might help provide some edge to the strike teams expected to be a part of that conflict. Though Conquest technology had been restricted by agreement with CONCORD, many felt that its deployment was inevitable, and the Minmatar wished to be proactive in their fear.\n\nThe r",
+  "boxWidth": 4.3,
+  "boxHeight": 22.59,
+  "boxLength": 15.82
+}

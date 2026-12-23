@@ -1,0 +1,43 @@
+{
+  "id": "exequror",
+  "name": "Exequror-class Cruiser",
+  "race": "Gallente",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 4,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 610.0,
+  "cpu": 275.0,
+  "capacitor": 1925.0,
+  "capacitorRechargeTime": 385.0,
+  "shieldHP": 1000.0,
+  "armorHP": 1400.0,
+  "hullHP": 1600.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 240.0,
+  "signatureRadius": 80.0,
+  "mass": 11020000.0,
+  "agility": 0.61,
+  "cargoHold": 495.0,
+  "warpSpeed": 4.0,
+  "description": "In YC114 each major empire faction, having been embroiled in a harrowing, extensive, long-term war, recognized the growing need for support and logistics functionality in their vessels during the kind of protracted interstellar warfare that might otherwise prove exhausting for its participants. Both Frigate and Cruiser-class ships were put under the microscope, and in the Gallente Federation the o",
+  "boxWidth": 9.64,
+  "boxHeight": 8.85,
+  "boxLength": 22.0
+}

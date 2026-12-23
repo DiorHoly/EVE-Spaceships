@@ -1,0 +1,13 @@
+{
+  "id": "capital_shield_booster",
+  "name": "Capital Shield Booster I",
+  "category": "MID",
+  "group": "SHIELD_BOOSTER",
+  "powergrid": 75000.0,
+  "cpu": 300.0,
+  "capacitorUse": 450.0,
+  "cycleTime": 7.5,
+  "attributes": {
+    "shieldBoostPerCycle": 8400.0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dual_250mm_railgun",
+  "name": "Dual 250mm Railgun I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 16.0,
+  "cpu": 28.0,
+  "capacitorUse": 2.8,
+  "cycleTime": 7.2,
+  "attributes": {
+    "damageKinetic": 28.0,
+    "damageThermal": 16.0,
+    "optimalRange": 18000.0,
+    "falloffRange": 8000.0,
+    "trackingSpeed": 0.018
+  }
+}

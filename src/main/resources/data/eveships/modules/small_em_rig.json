@@ -1,0 +1,13 @@
+{
+  "id": "small_em_rig",
+  "name": "Small Anti-EM Screen Reinforcer I",
+  "category": "RIG",
+  "group": "RIG",
+  "powergrid": 0.0,
+  "cpu": 0.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "shieldEmResist": 15.0
+  }
+}

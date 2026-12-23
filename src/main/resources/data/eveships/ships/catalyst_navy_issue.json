@@ -1,0 +1,43 @@
+{
+  "id": "catalyst_navy_issue",
+  "name": "Catalyst Navy Issue-class Destroyer",
+  "race": "Gallente",
+  "hullClass": "DESTROYER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 3,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 85.0,
+  "cpu": 185.0,
+  "capacitor": 650.0,
+  "capacitorRechargeTime": 350.0,
+  "shieldHP": 1125.0,
+  "armorHP": 1200.0,
+  "hullHP": 1350.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 280.0,
+  "signatureRadius": 68.0,
+  "mass": 1550000.0,
+  "agility": 2.65,
+  "cargoHold": 450.0,
+  "warpSpeed": 4.5,
+  "description": "Despite its reputation for over-reliance on drones, the Federation Navy makes use of a number of powerful \"gunboat\" designs at every scale of combat and the Catalyst's well-earned reputation as a potent anti-frigate platform led to a Navy Issue upgrade program. The Navy's updated Catalyst has been enhanced with improved armor technology and highly-efficient weapon systems. To accompany the improve",
+  "boxWidth": 6.05,
+  "boxHeight": 4.98,
+  "boxLength": 19.41
+}

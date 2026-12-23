@@ -1,0 +1,15 @@
+{
+  "id": "torpedo_launcher_ii",
+  "name": "Torpedo Launcher II",
+  "category": "HIGH",
+  "group": "MISSILE_LAUNCHER",
+  "powergrid": 66.0,
+  "cpu": 50.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 17.1,
+  "attributes": {
+    "damageKinetic": 368.0,
+    "flightTime": 6.0,
+    "missileVelocity": 1700.0
+  }
+}

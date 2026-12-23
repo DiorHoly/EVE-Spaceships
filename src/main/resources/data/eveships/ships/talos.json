@@ -1,0 +1,43 @@
+{
+  "id": "talos",
+  "name": "Talos-class Battlecruiser",
+  "race": "Gallente",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 4,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 1100.0,
+  "cpu": 360.0,
+  "capacitor": 3100.0,
+  "capacitorRechargeTime": 775.0,
+  "shieldHP": 1750.0,
+  "armorHP": 1890.0,
+  "hullHP": 2180.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 235.0,
+  "signatureRadius": 220.0,
+  "mass": 15552000.0,
+  "agility": 0.45,
+  "cargoHold": 600.0,
+  "warpSpeed": 3.5,
+  "description": "The Talos began in YC 110 as a R&D concept by <a href=showinfo:30//500014>ORE</a>. Conceived as a patrol craft for mining operations in lawless space, the Talos would have been abandoned completely were it not adopted by the Black Eagles, a black-ops branch of the <a href=showinfo:30//500004>Gallente</a> government. The Black Eagles stripped the Talos of non-essential systems and bolted on battles",
+  "boxWidth": 10.36,
+  "boxHeight": 5.48,
+  "boxLength": 23.09
+}

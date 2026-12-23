@@ -1,0 +1,43 @@
+{
+  "id": "augoror_navy_issue",
+  "name": "Augoror Navy Issue-class Cruiser",
+  "race": "Amarr",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 3,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 1150.0,
+  "cpu": 320.0,
+  "capacitor": 1625.0,
+  "capacitorRechargeTime": 465.0,
+  "shieldHP": 1600.0,
+  "armorHP": 3100.0,
+  "hullHP": 2800.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 245.0,
+  "signatureRadius": 120.0,
+  "mass": 13150000.0,
+  "agility": 0.38,
+  "cargoHold": 480.0,
+  "warpSpeed": 4.0,
+  "description": "The Navy-issued version of the Augoror cruiser is an extremely resilient piece of hardware able to provide very good support in fleet battles, but it is also a relatively nimble cruiser ideally suited for escort duties as well as smaller skirmishes. Created to fill a void within the ranks of the traditionally slow and lumbering Amarrian fleet, this vessel has fit in perfectly.",
+  "boxWidth": 7.24,
+  "boxHeight": 10.47,
+  "boxLength": 16.49
+}

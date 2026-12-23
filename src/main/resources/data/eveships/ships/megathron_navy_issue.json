@@ -1,0 +1,43 @@
+{
+  "id": "megathron_navy_issue",
+  "name": "Megathron Navy Issue-class Battleship",
+  "race": "Gallente",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 4,
+    "low": 8,
+    "rig": 3
+  },
+  "powergrid": 16275.0,
+  "cpu": 630.0,
+  "capacitor": 6000.0,
+  "capacitorRechargeTime": 1150.0,
+  "shieldHP": 9900.0,
+  "armorHP": 10450.0,
+  "hullHP": 11550.0,
+  "shieldRechargeTime": 3390.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 135.0,
+  "signatureRadius": 385.0,
+  "mass": 98400000.0,
+  "agility": 0.105,
+  "cargoHold": 840.0,
+  "warpSpeed": 3.0,
+  "description": "The powerful Navy Megathron has seen the end of many a threat to the Federation's security, and it's only getting better. Recent improvements in the original design have paved the way for its use in a wider field of tactical operations than originally intended, making it one of the most useful war vessels to be found anywhere.",
+  "boxWidth": 9.45,
+  "boxHeight": 8.24,
+  "boxLength": 22.69
+}

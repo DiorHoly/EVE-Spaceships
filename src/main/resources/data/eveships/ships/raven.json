@@ -1,0 +1,43 @@
+{
+  "id": "raven",
+  "name": "Raven-class Battleship",
+  "race": "Caldari",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 6,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 10500.0,
+  "cpu": 750.0,
+  "capacitor": 6000.0,
+  "capacitorRechargeTime": 1200.0,
+  "shieldHP": 7500.0,
+  "armorHP": 6000.0,
+  "hullHP": 6400.0,
+  "shieldRechargeTime": 2500.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 115.0,
+  "signatureRadius": 400.0,
+  "mass": 99300000.0,
+  "agility": 0.13,
+  "cargoHold": 665.0,
+  "warpSpeed": 2.0,
+  "description": "Caldari battleship capable of unleashing devastating missile strikes.",
+  "boxWidth": 21.76,
+  "boxHeight": 6.47,
+  "boxLength": 22.69
+}

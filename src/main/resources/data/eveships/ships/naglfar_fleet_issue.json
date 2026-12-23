@@ -1,0 +1,43 @@
+{
+  "id": "naglfar_fleet_issue",
+  "name": "Naglfar Fleet Issue-class Dreadnought",
+  "race": "Minmatar",
+  "hullClass": "DREADNOUGHT",
+  "techLevel": 1,
+  "slots": {
+    "high": 6,
+    "mid": 7,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 640000.0,
+  "cpu": 900.0,
+  "capacitor": 50000.0,
+  "capacitorRechargeTime": 3660.0,
+  "shieldHP": 143250.0,
+  "armorHP": 143250.0,
+  "hullHP": 143250.0,
+  "shieldRechargeTime": 15000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 80.0,
+  "signatureRadius": 11000.0,
+  "mass": 1260000000.0,
+  "agility": 0.045,
+  "cargoHold": 2900.0,
+  "warpSpeed": 1.5,
+  "description": "Versatility in fleet ship designs has long been a watchword of Minmatar naval doctrine, and the Naglfar Fleet Issue continues that tradition by building on the strengths of the already highly-adaptable base Naglfar-class. Across the board upgrades to defenses, improved repair systems, and enhanced projectile weapon systems significantly improve the performance and capabilities of the Republic Flee",
+  "boxWidth": 4.2,
+  "boxHeight": 38.81,
+  "boxLength": 10.28
+}

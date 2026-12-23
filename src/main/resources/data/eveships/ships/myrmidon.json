@@ -1,0 +1,43 @@
+{
+  "id": "myrmidon",
+  "name": "Myrmidon-class Battlecruiser",
+  "race": "Gallente",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 5,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 1050.0,
+  "cpu": 400.0,
+  "capacitor": 2900.0,
+  "capacitorRechargeTime": 725.0,
+  "shieldHP": 3500.0,
+  "armorHP": 4500.0,
+  "hullHP": 4750.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 145.0,
+  "signatureRadius": 305.0,
+  "mass": 12700000.0,
+  "agility": 0.7,
+  "cargoHold": 400.0,
+  "warpSpeed": 3.5,
+  "description": "Worried that their hot-shot pilots would burn brightly in their eagerness to engage the enemy, the Federation Navy created a ship that encourages caution over foolhardiness. A hardier version of its counterpart, the Myrmidon is a ship designed to persist in battle. Its numerous medium and high slots allow it to slowly bulldoze its way through the opposition, while its massive drone space ensures t",
+  "boxWidth": 5.31,
+  "boxHeight": 23.09,
+  "boxLength": 11.93
+}

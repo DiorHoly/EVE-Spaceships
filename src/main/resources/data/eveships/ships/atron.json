@@ -1,0 +1,43 @@
+{
+  "id": "atron",
+  "name": "Atron-class Frigate",
+  "race": "Gallente",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 3,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 37.0,
+  "cpu": 147.0,
+  "capacitor": 330.0,
+  "capacitorRechargeTime": 165.0,
+  "shieldHP": 300.0,
+  "armorHP": 350.0,
+  "hullHP": 400.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 420.0,
+  "signatureRadius": 35.0,
+  "mass": 1050000.0,
+  "agility": 2.8,
+  "cargoHold": 145.0,
+  "warpSpeed": 5.0,
+  "description": "The Atron is a hard nugget with an advanced power conduit system, but little space for cargo. Although it is a good harvester when it comes to mining, its main ability is as a combat vessel.",
+  "boxWidth": 11.77,
+  "boxHeight": 6.24,
+  "boxLength": 9.86
+}

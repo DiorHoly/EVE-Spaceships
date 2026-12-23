@@ -1,0 +1,15 @@
+{
+  "id": "rocket_launcher_ii",
+  "name": "Rocket Launcher II",
+  "category": "HIGH",
+  "group": "MISSILE_LAUNCHER",
+  "powergrid": 1.2,
+  "cpu": 17.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 4.0,
+  "attributes": {
+    "damageExplosive": 30.0,
+    "flightTime": 2.0,
+    "missileVelocity": 2500.0
+  }
+}

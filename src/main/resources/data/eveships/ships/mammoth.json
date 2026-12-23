@@ -1,0 +1,43 @@
+{
+  "id": "mammoth",
+  "name": "Mammoth-class Industrial",
+  "race": "Minmatar",
+  "hullClass": "INDUSTRIAL",
+  "techLevel": 1,
+  "slots": {
+    "high": 2,
+    "mid": 4,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 80.0,
+  "cpu": 250.0,
+  "capacitor": 560.0,
+  "capacitorRechargeTime": 312.5,
+  "shieldHP": 640.0,
+  "armorHP": 600.0,
+  "hullHP": 935.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 120.0,
+  "signatureRadius": 180.0,
+  "mass": 11500000.0,
+  "agility": 0.91,
+  "cargoHold": 5500.0,
+  "warpSpeed": 3.5,
+  "description": "The Mammoth is the largest hauler in the Minmatar Republic's light cargo ship fleets. It was designed with aid from the Gallente Federation, making the Mammoth both large and powerful yet also nimble and technologically advanced. A very good buy.",
+  "boxWidth": 6.85,
+  "boxHeight": 4.76,
+  "boxLength": 25.5
+}

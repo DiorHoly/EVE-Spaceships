@@ -1,0 +1,13 @@
+{
+  "id": "large_shield_booster",
+  "name": "Large Shield Booster I",
+  "category": "MID",
+  "group": "SHIELD_BOOSTER",
+  "powergrid": 150.0,
+  "cpu": 80.0,
+  "capacitorUse": 30.0,
+  "cycleTime": 3.0,
+  "attributes": {
+    "shieldBoostPerCycle": 240.0
+  }
+}

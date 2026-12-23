@@ -1,0 +1,13 @@
+{
+  "id": "capacitor_booster",
+  "name": "Capacitor Booster I",
+  "category": "MID",
+  "group": "ENGINEERING",
+  "powergrid": 1.0,
+  "cpu": 10.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "capacitorBonus": 500.0
+  }
+}

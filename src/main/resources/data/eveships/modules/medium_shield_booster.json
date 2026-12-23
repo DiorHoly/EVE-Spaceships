@@ -1,0 +1,13 @@
+{
+  "id": "medium_shield_booster",
+  "name": "Medium Shield Booster I",
+  "category": "MID",
+  "group": "SHIELD_BOOSTER",
+  "powergrid": 15.0,
+  "cpu": 40.0,
+  "capacitorUse": 6.0,
+  "cycleTime": 2.5,
+  "attributes": {
+    "shieldBoostPerCycle": 90.0
+  }
+}

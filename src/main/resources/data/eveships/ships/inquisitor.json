@@ -1,0 +1,43 @@
+{
+  "id": "inquisitor",
+  "name": "Inquisitor-class Frigate",
+  "race": "Amarr",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 2,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 51.0,
+  "cpu": 135.0,
+  "capacitor": 675.0,
+  "capacitorRechargeTime": 337.5,
+  "shieldHP": 225.0,
+  "armorHP": 500.0,
+  "hullHP": 330.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 405.0,
+  "signatureRadius": 34.0,
+  "mass": 1630000.0,
+  "agility": 3.55,
+  "cargoHold": 250.0,
+  "warpSpeed": 5.0,
+  "description": "In YC114 each major empire faction, having been embroiled in a harrowing, extensive, long-term war, recognized the growing need for support and logistics functionality in their vessels during the kind of protracted interstellar warfare that might otherwise prove exhausting for its participants. In the Amarr Empire, this led to the redesign and redeployment of the Inquisitor.\n\nThe Inquisitor was or",
+  "boxWidth": 2.32,
+  "boxHeight": 5.93,
+  "boxLength": 11.27
+}

@@ -1,0 +1,13 @@
+{
+  "id": "small_trimark_pump",
+  "name": "Small Trimark Armor Pump I",
+  "category": "RIG",
+  "group": "RIG",
+  "powergrid": 0.0,
+  "cpu": 0.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "armorHPPct": 15.0
+  }
+}

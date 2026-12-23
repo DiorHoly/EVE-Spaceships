@@ -1,0 +1,43 @@
+{
+  "id": "phoenix",
+  "name": "Phoenix-class Dreadnought",
+  "race": "Caldari",
+  "hullClass": "DREADNOUGHT",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 7,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 550000.0,
+  "cpu": 990.0,
+  "capacitor": 52500.0,
+  "capacitorRechargeTime": 3850.0,
+  "shieldHP": 104200.0,
+  "armorHP": 86800.0,
+  "hullHP": 104200.0,
+  "shieldRechargeTime": 15000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 70.0,
+  "signatureRadius": 11200.0,
+  "mass": 1270000000.0,
+  "agility": 0.045,
+  "cargoHold": 2750.0,
+  "warpSpeed": 1.5,
+  "description": "In terms of Caldari design philosophy, the Phoenix is a chip off the old block. With a heavily tweaked missile interface, targeting arrays of surpassing quality and the most advanced shield systems to be found anywhere, it is considered the strongest long-range installation attacker out there.\n\nWhile its shield boosting actuators allow the Phoenix, when properly equipped, to withstand tremendous p",
+  "boxWidth": 11.58,
+  "boxHeight": 8.33,
+  "boxLength": 38.81
+}

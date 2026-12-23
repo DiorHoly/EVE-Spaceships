@@ -1,0 +1,17 @@
+{
+  "id": "dual_giga_pulse_laser_ii",
+  "name": "Dual Giga Pulse Laser II",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 137500.0,
+  "cpu": 88.0,
+  "capacitorUse": 128.0,
+  "cycleTime": 12.0,
+  "attributes": {
+    "damageEm": 880.0,
+    "damageThermal": 484.0,
+    "optimalRange": 46200.0,
+    "falloffRange": 20000.0,
+    "trackingSpeed": 0.007
+  }
+}

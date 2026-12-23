@@ -1,0 +1,43 @@
+{
+  "id": "imicus_navy_issue",
+  "name": "Imicus Navy Issue-class Frigate",
+  "race": "Gallente",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 4,
+    "low": 4,
+    "rig": 3
+  },
+  "powergrid": 39.0,
+  "cpu": 180.0,
+  "capacitor": 400.0,
+  "capacitorRechargeTime": 200.0,
+  "shieldHP": 475.0,
+  "armorHP": 600.0,
+  "hullHP": 475.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 345.0,
+  "signatureRadius": 41.0,
+  "mass": 997000.0,
+  "agility": 4.15,
+  "cargoHold": 400.0,
+  "warpSpeed": 5.0,
+  "description": "The Imicus has had a long history as a semi-industrial platform used first as a convenient startup mining platform, and then as an explorer and salvager by enterprising Gallente pilots. The Federation Navy issued a requirement for a scouting and exploration vessel with enough combat capability to respond aggressively to any immediate threats. As something inevitably had to give in the quest for en",
+  "boxWidth": 9.13,
+  "boxHeight": 12.87,
+  "boxLength": 7.81
+}

@@ -1,0 +1,43 @@
+{
+  "id": "cyclone_fleet_issue",
+  "name": "Cyclone Fleet Issue-class Battlecruiser",
+  "race": "Minmatar",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 5,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 1100.0,
+  "cpu": 600.0,
+  "capacitor": 2900.0,
+  "capacitorRechargeTime": 725.0,
+  "shieldHP": 7875.0,
+  "armorHP": 5625.0,
+  "hullHP": 5625.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 180.0,
+  "signatureRadius": 250.0,
+  "mass": 12400000.0,
+  "agility": 0.68,
+  "cargoHold": 450.0,
+  "warpSpeed": 3.5,
+  "description": "Following a hotly contested bidding process, a joint development group of engineers from the Brutor and Sebiestor Tribes were tasked with drafting a response to disturbing intelligence documents obtained in a raid on an Amarr frigate and destroyer systems research facility in the system of Arayar. How does one answer a wide range of yet unknown and emerging threats? Volume of fire. \n\nTo this end, ",
+  "boxWidth": 8.1,
+  "boxHeight": 7.3,
+  "boxLength": 22.89
+}

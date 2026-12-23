@@ -1,0 +1,43 @@
+{
+  "id": "vigil_fleet_issue",
+  "name": "Vigil Fleet Issue-class Frigate",
+  "race": "Minmatar",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 4,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 38.0,
+  "cpu": 190.0,
+  "capacitor": 300.0,
+  "capacitorRechargeTime": 150.0,
+  "shieldHP": 525.0,
+  "armorHP": 525.0,
+  "hullHP": 425.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 400.0,
+  "signatureRadius": 34.0,
+  "mass": 1080000.0,
+  "agility": 3.2,
+  "cargoHold": 250.0,
+  "warpSpeed": 5.0,
+  "description": "The Vigil Fleet Issue is the latest development from the Republic Fleet's innovative R&D labs. Designed with the demands of Capsuleer loyalist corporations in mind, this aggressive ship is intended to support new offensive operations into the Empire's vulnerable constellations in The Bleak Lands and Devoid regions. Long range stasis webifiers and high speed allow the Vigil Fleet Issue to chase dow",
+  "boxWidth": 4.8,
+  "boxHeight": 12.41,
+  "boxLength": 5.39
+}

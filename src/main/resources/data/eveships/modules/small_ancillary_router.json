@@ -1,0 +1,13 @@
+{
+  "id": "small_ancillary_router",
+  "name": "Small Ancillary Current Router I",
+  "category": "RIG",
+  "group": "RIG",
+  "powergrid": 0.0,
+  "cpu": 0.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "powergridPct": 10.0
+  }
+}

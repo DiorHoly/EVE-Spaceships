@@ -1,0 +1,43 @@
+{
+  "id": "typhoon_fleet_issue",
+  "name": "Typhoon Fleet Issue-class Battleship",
+  "race": "Minmatar",
+  "hullClass": "BATTLESHIP",
+  "techLevel": 1,
+  "slots": {
+    "high": 8,
+    "mid": 5,
+    "low": 7,
+    "rig": 3
+  },
+  "powergrid": 13000.0,
+  "cpu": 660.0,
+  "capacitor": 5800.0,
+  "capacitorRechargeTime": 1100.0,
+  "shieldHP": 10450.0,
+  "armorHP": 9900.0,
+  "hullHP": 9900.0,
+  "shieldRechargeTime": 3390.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 138.0,
+  "signatureRadius": 320.0,
+  "mass": 102600000.0,
+  "agility": 0.11,
+  "cargoHold": 750.0,
+  "warpSpeed": 3.0,
+  "description": "Possibly the most versatile vessel in New Eden, the Typhoon Fleet Issue is a true wonder in design adaptability. Boasting improved fittings, speed and weapon hardpoints over its standard counterpart, this ship is widely known as an invaluable wild card in any small-scale engagement.",
+  "boxWidth": 6.27,
+  "boxHeight": 4.12,
+  "boxLength": 22.69
+}

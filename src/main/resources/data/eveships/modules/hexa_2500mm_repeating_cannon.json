@@ -1,0 +1,17 @@
+{
+  "id": "hexa_2500mm_repeating_cannon",
+  "name": "Hexa 2500mm Repeating Cannon I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 100000.0,
+  "cpu": 55.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 8.0,
+  "attributes": {
+    "damageKinetic": 500.0,
+    "damageExplosive": 330.0,
+    "optimalRange": 25000.0,
+    "falloffRange": 28800.0,
+    "trackingSpeed": 0.01
+  }
+}

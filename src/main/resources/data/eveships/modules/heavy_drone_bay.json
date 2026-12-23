@@ -1,0 +1,18 @@
+{
+  "id": "heavy_drone_bay",
+  "name": "Heavy Drone Bay I",
+  "category": "HIGH",
+  "group": "DRONE",
+  "powergrid": 50.0,
+  "cpu": 38.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 1.0,
+  "attributes": {
+    "droneCount": 2.0,
+    "droneDamageEm": 13.0,
+    "droneDamageThermal": 9.0,
+    "droneCycleTime": 3.0,
+    "droneRange": 52.0,
+    "droneSpeed": 0.42
+  }
+}

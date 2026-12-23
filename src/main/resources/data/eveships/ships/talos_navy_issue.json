@@ -1,0 +1,43 @@
+{
+  "id": "talos_navy_issue",
+  "name": "Talos Navy Issue-class Battlecruiser",
+  "race": "Gallente",
+  "hullClass": "BATTLECRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 7,
+    "mid": 4,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 975.0,
+  "cpu": 360.0,
+  "capacitor": 3100.0,
+  "capacitorRechargeTime": 775.0,
+  "shieldHP": 2200.0,
+  "armorHP": 2400.0,
+  "hullHP": 2750.0,
+  "shieldRechargeTime": 1400.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 265.0,
+  "signatureRadius": 220.0,
+  "mass": 15552000.0,
+  "agility": 0.43,
+  "cargoHold": 600.0,
+  "warpSpeed": 3.5,
+  "description": "The industrial innovations unlocked by Operation Rogue Edge in YC128 allowed the Federation Navy to explore new frontiers of iterative and creative development. The Talos Navy Issue is the result of that design and development program, a sturdier and more damage-efficient version of the basic design.",
+  "boxWidth": 10.36,
+  "boxHeight": 5.48,
+  "boxLength": 23.09
+}

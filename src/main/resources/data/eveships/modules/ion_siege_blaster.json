@@ -1,0 +1,17 @@
+{
+  "id": "ion_siege_blaster",
+  "name": "Ion Siege Blaster I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 99000.0,
+  "cpu": 105.0,
+  "capacitorUse": 40.0,
+  "cycleTime": 10.0,
+  "attributes": {
+    "damageKinetic": 500.0,
+    "damageThermal": 250.0,
+    "optimalRange": 20000.0,
+    "falloffRange": 25000.0,
+    "trackingSpeed": 0.011
+  }
+}

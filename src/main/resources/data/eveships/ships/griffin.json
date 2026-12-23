@@ -1,0 +1,43 @@
+{
+  "id": "griffin",
+  "name": "Griffin-class Frigate",
+  "race": "Caldari",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 2,
+    "mid": 5,
+    "low": 2,
+    "rig": 3
+  },
+  "powergrid": 28.0,
+  "cpu": 240.0,
+  "capacitor": 245.0,
+  "capacitorRechargeTime": 135.0,
+  "shieldHP": 400.0,
+  "armorHP": 250.0,
+  "hullHP": 250.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 45.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 325.0,
+  "signatureRadius": 40.0,
+  "mass": 1056000.0,
+  "agility": 3.5,
+  "cargoHold": 260.0,
+  "warpSpeed": 5.0,
+  "description": "The Griffin is much used by the Caldari Navy as a support vessel in combat squadrons, using its impressive array of electronic gadgetry to disrupt the operation of target ships, making them easy prey for traditional combat vessels.",
+  "boxWidth": 7.39,
+  "boxHeight": 13.68,
+  "boxLength": 11.96
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dual_heavy_pulse_laser",
+  "name": "Dual Heavy Pulse Laser I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 15.0,
+  "cpu": 40.0,
+  "capacitorUse": 3.3,
+  "cycleTime": 6.1,
+  "attributes": {
+    "damageEm": 25.0,
+    "damageThermal": 15.0,
+    "optimalRange": 15700.0,
+    "falloffRange": 5200.0,
+    "trackingSpeed": 0.02
+  }
+}

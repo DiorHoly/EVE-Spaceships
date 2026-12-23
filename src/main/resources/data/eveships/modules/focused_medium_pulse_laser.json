@@ -1,0 +1,17 @@
+{
+  "id": "focused_medium_pulse_laser",
+  "name": "Focused Medium Pulse Laser I",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 12.0,
+  "cpu": 25.0,
+  "capacitorUse": 2.0,
+  "cycleTime": 5.5,
+  "attributes": {
+    "damageEm": 22.0,
+    "damageThermal": 15.0,
+    "optimalRange": 9000.0,
+    "falloffRange": 4500.0,
+    "trackingSpeed": 0.05
+  }
+}

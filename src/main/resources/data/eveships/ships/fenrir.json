@@ -1,0 +1,43 @@
+{
+  "id": "fenrir",
+  "name": "Fenrir-class Freighter",
+  "race": "Minmatar",
+  "hullClass": "FREIGHTER",
+  "techLevel": 1,
+  "slots": {
+    "high": 0,
+    "mid": 0,
+    "low": 3,
+    "rig": 0
+  },
+  "powergrid": 3.0,
+  "cpu": 1.0,
+  "capacitor": 3000.0,
+  "capacitorRechargeTime": 184.8,
+  "shieldHP": 57600.0,
+  "armorHP": 26400.0,
+  "hullHP": 78000.0,
+  "shieldRechargeTime": 6000.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 81.0,
+  "signatureRadius": 10385.0,
+  "mass": 820000000.0,
+  "agility": 0.062,
+  "cargoHold": 435000.0,
+  "warpSpeed": 1.5,
+  "description": "Third in line to jump on the freighter bandwagon, the Republic decided early in the design process to focus on a balance between all ship systems. True to form, their creation is comparatively lightweight - though lightweight is certainly not a term easily applicable to this giant.",
+  "boxWidth": 7.4,
+  "boxHeight": 10.49,
+  "boxLength": 30.27
+}

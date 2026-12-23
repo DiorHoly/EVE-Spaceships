@@ -1,0 +1,43 @@
+{
+  "id": "omen",
+  "name": "Omen-class Cruiser",
+  "race": "Amarr",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 4,
+    "mid": 3,
+    "low": 6,
+    "rig": 3
+  },
+  "powergrid": 880.0,
+  "cpu": 300.0,
+  "capacitor": 1500.0,
+  "capacitorRechargeTime": 500.0,
+  "shieldHP": 1100.0,
+  "armorHP": 1800.0,
+  "hullHP": 1600.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 250.0,
+  "signatureRadius": 105.0,
+  "mass": 11250000.0,
+  "agility": 0.48,
+  "cargoHold": 500.0,
+  "warpSpeed": 3.0,
+  "description": "Amarr cruiser using pulse lasers and heavy armor to hold the line.",
+  "boxWidth": 6.94,
+  "boxHeight": 6.71,
+  "boxLength": 19.07
+}

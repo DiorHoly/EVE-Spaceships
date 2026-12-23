@@ -1,0 +1,14 @@
+{
+  "id": "nanofiber_structure",
+  "name": "Nanofiber Internal Structure I",
+  "category": "LOW",
+  "group": "ENGINEERING",
+  "powergrid": 1.0,
+  "cpu": 15.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "agilityBonus": -18.0,
+    "massAddition": -120000.0
+  }
+}

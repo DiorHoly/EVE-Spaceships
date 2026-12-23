@@ -1,0 +1,43 @@
+{
+  "id": "rupture",
+  "name": "Rupture-class Cruiser",
+  "race": "Minmatar",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 4,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 950.0,
+  "cpu": 310.0,
+  "capacitor": 1350.0,
+  "capacitorRechargeTime": 450.0,
+  "shieldHP": 1250.0,
+  "armorHP": 1700.0,
+  "hullHP": 1500.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 245.0,
+  "signatureRadius": 115.0,
+  "mass": 11250000.0,
+  "agility": 0.5,
+  "cargoHold": 550.0,
+  "warpSpeed": 3.0,
+  "description": "Minmatar cruiser balancing speed, armor and projectile firepower.",
+  "boxWidth": 5.06,
+  "boxHeight": 12.47,
+  "boxLength": 16.94
+}

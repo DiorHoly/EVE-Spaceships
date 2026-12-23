@@ -1,0 +1,43 @@
+{
+  "id": "scythe",
+  "name": "Scythe-class Cruiser",
+  "race": "Minmatar",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 5,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 375.0,
+  "cpu": 300.0,
+  "capacitor": 1750.0,
+  "capacitorRechargeTime": 350.0,
+  "shieldHP": 1400.0,
+  "armorHP": 1100.0,
+  "hullHP": 1300.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 260.0,
+  "signatureRadius": 75.0,
+  "mass": 11110000.0,
+  "agility": 0.57,
+  "cargoHold": 475.0,
+  "warpSpeed": 4.0,
+  "description": "In YC114 each major empire faction, having been embroiled in a harrowing, extensive, long-term war, recognized the growing need for support and logistics functionality in their vessels during the kind of protracted interstellar warfare that might otherwise prove exhausting for its participants. Both Frigate and Cruiser-class ships were put under the microscope, and in the Minmatar Republic the out",
+  "boxWidth": 6.78,
+  "boxHeight": 7.61,
+  "boxLength": 19.06
+}

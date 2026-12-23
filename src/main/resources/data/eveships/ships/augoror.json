@@ -1,0 +1,43 @@
+{
+  "id": "augoror",
+  "name": "Augoror-class Cruiser",
+  "race": "Amarr",
+  "hullClass": "CRUISER",
+  "techLevel": 1,
+  "slots": {
+    "high": 5,
+    "mid": 3,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 650.0,
+  "cpu": 275.0,
+  "capacitor": 2250.0,
+  "capacitorRechargeTime": 450.0,
+  "shieldHP": 1000.0,
+  "armorHP": 1650.0,
+  "hullHP": 1550.0,
+  "shieldRechargeTime": 1250.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 235.0,
+  "signatureRadius": 90.0,
+  "mass": 12870000.0,
+  "agility": 0.56,
+  "cargoHold": 465.0,
+  "warpSpeed": 4.0,
+  "description": "In YC114 each major empire faction, having been embroiled in a harrowing, extensive, long-term war, recognized the growing need for support and logistics functionality in their vessels during the kind of protracted interstellar warfare that might otherwise prove exhausting for its participants. Both Frigate and Cruiser-class ships were put under the microscope, and in the Amarr Empire the outcome ",
+  "boxWidth": 7.24,
+  "boxHeight": 10.47,
+  "boxLength": 16.49
+}

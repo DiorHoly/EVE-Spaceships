@@ -1,0 +1,13 @@
+{
+  "id": "thermal_energized_membrane",
+  "name": "Thermal Energized Membrane I",
+  "category": "LOW",
+  "group": "HARDENER",
+  "powergrid": 1.0,
+  "cpu": 20.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "resistThermalBonus": 40.0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "maulus",
+  "name": "Maulus-class Frigate",
+  "race": "Gallente",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 2,
+    "mid": 4,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 28.0,
+  "cpu": 230.0,
+  "capacitor": 275.0,
+  "capacitorRechargeTime": 150.0,
+  "shieldHP": 300.0,
+  "armorHP": 350.0,
+  "hullHP": 400.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 35.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 375.0,
+  "signatureRadius": 40.0,
+  "mass": 1063000.0,
+  "agility": 3.25,
+  "cargoHold": 275.0,
+  "warpSpeed": 5.0,
+  "description": "The Maulus is a high-tech vessel, specialized for electronic warfare. It is particularly valued in fleet warfare due to its optimization for sensor dampening technology.",
+  "boxWidth": 8.16,
+  "boxHeight": 12.65,
+  "boxLength": 7.94
+}

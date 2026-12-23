@@ -1,0 +1,14 @@
+{
+  "id": "1600mm_plate",
+  "name": "1600mm Rolled Tungsten Plate I",
+  "category": "LOW",
+  "group": "ARMOR_PLATE",
+  "powergrid": 150.0,
+  "cpu": 35.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 0.0,
+  "attributes": {
+    "armorHPBonus": 4200.0,
+    "massAddition": 3750000.0
+  }
+}

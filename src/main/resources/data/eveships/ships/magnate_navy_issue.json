@@ -1,0 +1,43 @@
+{
+  "id": "magnate_navy_issue",
+  "name": "Magnate Navy Issue-class Frigate",
+  "race": "Amarr",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 3,
+    "low": 5,
+    "rig": 3
+  },
+  "powergrid": 49.0,
+  "cpu": 195.0,
+  "capacitor": 500.0,
+  "capacitorRechargeTime": 250.0,
+  "shieldHP": 400.0,
+  "armorHP": 700.0,
+  "hullHP": 400.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 350.0,
+  "signatureRadius": 39.0,
+  "mass": 1072000.0,
+  "agility": 3.8,
+  "cargoHold": 400.0,
+  "warpSpeed": 5.0,
+  "description": "The Magnate's history as a pet project of imperial engineers affected by the fashions and foibles of Amarr nobles has been brought under control by a rejuvenated Ministry of War and an Imperial Navy with very definite opinions as to the requirements for a naval scout and exploration frigate.\n\nTo that end, dedicated processing capacity for scan probe launchers has been included together with improv",
+  "boxWidth": 12.76,
+  "boxHeight": 12.52,
+  "boxLength": 10.21
+}

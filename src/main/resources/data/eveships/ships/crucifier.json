@@ -1,0 +1,43 @@
+{
+  "id": "crucifier",
+  "name": "Crucifier-class Frigate",
+  "race": "Amarr",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 2,
+    "mid": 4,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 27.0,
+  "cpu": 235.0,
+  "capacitor": 330.0,
+  "capacitorRechargeTime": 180.0,
+  "shieldHP": 250.0,
+  "armorHP": 400.0,
+  "hullHP": 350.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 50.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 20.0
+  },
+  "maxVelocity": 350.0,
+  "signatureRadius": 38.0,
+  "mass": 1064000.0,
+  "agility": 3.35,
+  "cargoHold": 265.0,
+  "warpSpeed": 5.0,
+  "description": "The Crucifier was first designed as an explorer/scout, but the current version employs the electronic equipment originally intended for scientific studies for more offensive purposes. The Crucifier's electronic and computer systems take up a large portion of the internal space leaving limited room for cargo or traditional weaponry.",
+  "boxWidth": 6.56,
+  "boxHeight": 5.57,
+  "boxLength": 13.49
+}

@@ -1,0 +1,17 @@
+{
+  "id": "heavy_neutron_blaster_ii",
+  "name": "Heavy Neutron Blaster II",
+  "category": "HIGH",
+  "group": "TURRET",
+  "powergrid": 8.8,
+  "cpu": 27.6,
+  "capacitorUse": 2.0,
+  "cycleTime": 4.085,
+  "attributes": {
+    "damageKinetic": 27.6,
+    "damageThermal": 13.8,
+    "optimalRange": 2100.0,
+    "falloffRange": 3000.0,
+    "trackingSpeed": 0.132
+  }
+}

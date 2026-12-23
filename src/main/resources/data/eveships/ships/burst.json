@@ -1,0 +1,43 @@
+{
+  "id": "burst",
+  "name": "Burst-class Frigate",
+  "race": "Minmatar",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 3,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 40.0,
+  "cpu": 190.0,
+  "capacitor": 560.0,
+  "capacitorRechargeTime": 280.0,
+  "shieldHP": 400.0,
+  "armorHP": 250.0,
+  "hullHP": 290.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 415.0,
+  "signatureRadius": 33.0,
+  "mass": 1420000.0,
+  "agility": 3.9,
+  "cargoHold": 260.0,
+  "warpSpeed": 5.0,
+  "description": "In YC114 each major empire faction, having been embroiled in a harrowing, extensive, long-term war, recognized the growing need for support and logistics functionality in their vessels during the kind of protracted interstellar warfare that might otherwise prove exhausting for its participants. In the Minmatar Republic, this led to the redesign and redeployment of the Burst.\n\nThe Burst had been a ",
+  "boxWidth": 10.76,
+  "boxHeight": 1.82,
+  "boxLength": 12.65
+}

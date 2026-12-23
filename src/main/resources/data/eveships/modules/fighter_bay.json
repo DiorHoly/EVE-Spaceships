@@ -1,0 +1,18 @@
+{
+  "id": "fighter_bay",
+  "name": "Fighter Bay I",
+  "category": "HIGH",
+  "group": "FIGHTER",
+  "powergrid": 80.0,
+  "cpu": 55.0,
+  "capacitorUse": 0.0,
+  "cycleTime": 1.0,
+  "attributes": {
+    "droneCount": 2.0,
+    "droneDamageEm": 18.0,
+    "droneDamageThermal": 14.0,
+    "droneCycleTime": 2.0,
+    "droneRange": 65.0,
+    "droneSpeed": 0.8
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "rifter",
+  "name": "Rifter-class Frigate",
+  "race": "Minmatar",
+  "hullClass": "FRIGATE",
+  "techLevel": 1,
+  "slots": {
+    "high": 3,
+    "mid": 3,
+    "low": 3,
+    "rig": 3
+  },
+  "powergrid": 37.0,
+  "cpu": 135.0,
+  "capacitor": 280.0,
+  "capacitorRechargeTime": 250.0,
+  "shieldHP": 300.0,
+  "armorHP": 450.0,
+  "hullHP": 400.0,
+  "shieldRechargeTime": 625.0,
+  "shieldResists": {
+    "em": 0.0,
+    "thermal": 20.0,
+    "kinetic": 40.0,
+    "explosive": 50.0
+  },
+  "armorResists": {
+    "em": 60.0,
+    "thermal": 35.0,
+    "kinetic": 25.0,
+    "explosive": 10.0
+  },
+  "maxVelocity": 365.0,
+  "signatureRadius": 35.0,
+  "mass": 1067000.0,
+  "agility": 3.9,
+  "cargoHold": 120.0,
+  "warpSpeed": 5.0,
+  "description": "The Minmatar Rifter is the classic fast attack frigate, loved for its speed and projectile turrets.",
+  "boxWidth": 9.85,
+  "boxHeight": 2.67,
+  "boxLength": 12.65
+}
